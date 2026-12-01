@@ -1,75 +1,75 @@
 {
-  "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-  "date": "2026-11-30",
-  "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+  "title": "AI data center boom strains construction labor across the U.S.",
+  "date": "2026-12-01",
+  "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
   "isWeeklyReview": false,
-  "summary": "SAP, a prominent German software firm, is reportedly planning to eliminate at least 10,000 jobs as part of a strategic shift towards artificial intelligence. This decision reflects the company's efforts to reshape its software business model in response to the evolving technological landscape. The move underscores the increasing importance of AI in the corporate sector and raises questions about the future of employment in traditional software roles.",
+  "summary": "The rapid expansion of AI data centers in the U.S., particularly in Abilene, Texas, is significantly influencing the local economy. While the construction boom creates job opportunities and stimulates economic growth, it also presents challenges such as a shortage of skilled labor. This dual impact highlights the complexities of technological advancement on regional development, as communities navigate both the benefits and drawbacks of such rapid industrial changes.",
   "vocab": [
     {
-      "word": "reshape",
-      "meaning": "재구성하다"
+      "word": "boom",
+      "meaning": "급증, 호황"
     },
     {
-      "word": "strategic",
-      "meaning": "전략적인"
+      "word": "impact",
+      "meaning": "영향, 충격"
     },
     {
-      "word": "eliminate",
-      "meaning": "제거하다"
+      "word": "stimulate",
+      "meaning": "자극하다, 촉진하다"
     },
     {
-      "word": "corporate",
-      "meaning": "기업의"
+      "word": "shortage",
+      "meaning": "부족, 결핍"
     },
     {
-      "word": "employment",
-      "meaning": "고용"
+      "word": "navigate",
+      "meaning": "이동하다, 조종하다"
     }
   ],
   "shadowing": [
-    "SAP is reportedly considering cutting jobs.",
-    "The company is reshaping its software business.",
-    "AI is becoming increasingly important in business.",
-    "This move raises questions about future employment.",
-    "The decision reflects a strategic shift towards technology."
+    "The AI data center boom is reshaping local economies.",
+    "Construction projects are facing labor shortages.",
+    "Abilene is experiencing both growth and challenges.",
+    "Job opportunities are increasing in the tech sector.",
+    "Communities must adapt to rapid industrial changes."
   ],
   "quizzes": [
     {
-      "question": "How many jobs is SAP reportedly cutting?",
+      "question": "What is the primary focus of the article?",
       "options": [
-        "5,000",
-        "10,000",
-        "15,000"
+        "The impact of AI data centers on local economies",
+        "The history of construction in Texas",
+        "The future of AI technology"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What challenge is mentioned regarding the construction boom?",
+      "options": [
+        "Increased funding for projects",
+        "Shortage of skilled labor",
+        "Rise in property values"
       ],
       "answer": 1
     },
     {
-      "question": "What is the focus of SAP's restructuring?",
+      "question": "Where did CNBC travel to report on the AI data center boom?",
       "options": [
-        "Cloud services",
-        "Artificial intelligence",
-        "Customer service"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What type of firm is SAP?",
-      "options": [
-        "A manufacturing company",
-        "A software firm",
-        "A retail company"
+        "Austin, Texas",
+        "Abilene, Texas",
+        "Dallas, Texas"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "SAP is reportedly considering cutting 10,000 jobs.",
-      "ai_suggestion": "SAP는 10,000개의 일자리를 줄이는 것을 검토하고 있다고 전해진다."
+      "original": "The AI data center construction boom is impacting the local economy.",
+      "ai_suggestion": "The surge in AI data center construction is affecting the regional economy."
     },
     {
-      "original": "This decision reflects the company's efforts to reshape its software business.",
-      "ai_suggestion": "이 결정은 회사가 소프트웨어 사업을 재구성하려는 노력을 반영한다."
+      "original": "Communities navigate both benefits and drawbacks of industrial changes.",
+      "ai_suggestion": "Communities are managing the advantages and disadvantages of industrial transformations."
     }
   ]
 }

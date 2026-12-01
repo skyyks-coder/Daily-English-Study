@@ -1,0 +1,75 @@
+{
+  "title": "AI data center boom strains construction labor across the U.S.",
+  "date": "2026-12-01",
+  "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+  "isWeeklyReview": false,
+  "summary": "The rapid expansion of AI data centers in the U.S., particularly in Abilene, Texas, is significantly influencing the local economy. While the construction boom creates job opportunities and stimulates economic growth, it also presents challenges such as a shortage of skilled labor. This dual impact highlights the complexities of technological advancement on regional development, as communities navigate both the benefits and drawbacks of such rapid industrial changes.",
+  "vocab": [
+    {
+      "word": "boom",
+      "meaning": "급증, 호황"
+    },
+    {
+      "word": "impact",
+      "meaning": "영향, 충격"
+    },
+    {
+      "word": "stimulate",
+      "meaning": "자극하다, 촉진하다"
+    },
+    {
+      "word": "shortage",
+      "meaning": "부족, 결핍"
+    },
+    {
+      "word": "navigate",
+      "meaning": "이동하다, 조종하다"
+    }
+  ],
+  "shadowing": [
+    "The AI data center boom is reshaping local economies.",
+    "Construction projects are facing labor shortages.",
+    "Abilene is experiencing both growth and challenges.",
+    "Job opportunities are increasing in the tech sector.",
+    "Communities must adapt to rapid industrial changes."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the primary focus of the article?",
+      "options": [
+        "The impact of AI data centers on local economies",
+        "The history of construction in Texas",
+        "The future of AI technology"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What challenge is mentioned regarding the construction boom?",
+      "options": [
+        "Increased funding for projects",
+        "Shortage of skilled labor",
+        "Rise in property values"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Where did CNBC travel to report on the AI data center boom?",
+      "options": [
+        "Austin, Texas",
+        "Abilene, Texas",
+        "Dallas, Texas"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "The AI data center construction boom is impacting the local economy.",
+      "ai_suggestion": "The surge in AI data center construction is affecting the regional economy."
+    },
+    {
+      "original": "Communities navigate both benefits and drawbacks of industrial changes.",
+      "ai_suggestion": "Communities are managing the advantages and disadvantages of industrial transformations."
+    }
+  ]
+}
