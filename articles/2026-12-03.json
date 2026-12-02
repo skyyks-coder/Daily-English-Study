@@ -1,0 +1,75 @@
+{
+  "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+  "date": "2026-12-03",
+  "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+  "isWeeklyReview": false,
+  "summary": "Meta has introduced its new device, the Muse Charm, priced at $299, which aims to explore consumer interest in AI hardware. This device will be bundled with a Verizon 5G wireless plan, enhancing its connectivity features. As the tech industry evolves, Meta's initiative reflects a growing trend towards integrating artificial intelligence into everyday devices, potentially reshaping user experiences in the digital landscape.",
+  "vocab": [
+    {
+      "word": "integrate",
+      "meaning": "통합하다"
+    },
+    {
+      "word": "initiative",
+      "meaning": "주도권, 계획"
+    },
+    {
+      "word": "consumer",
+      "meaning": "소비자"
+    },
+    {
+      "word": "explore",
+      "meaning": "탐구하다"
+    },
+    {
+      "word": "connectivity",
+      "meaning": "연결성"
+    }
+  ],
+  "shadowing": [
+    "Meta has introduced its new device, the Muse Charm.",
+    "The device is priced at $299.",
+    "It aims to explore consumer interest in AI hardware.",
+    "This device will be bundled with a Verizon 5G wireless plan.",
+    "Meta's initiative reflects a growing trend towards integrating AI."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the price of the Muse Charm device?",
+      "options": [
+        "$199",
+        "$299",
+        "$399"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which company is providing the wireless plan for Muse Charm?",
+      "options": [
+        "AT&T",
+        "Verizon",
+        "T-Mobile"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the main purpose of the Muse Charm?",
+      "options": [
+        "To explore AI hardware interest",
+        "To replace smartphones",
+        "To provide gaming services"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Meta says the Muse Charm device will cost $299.",
+      "ai_suggestion": "According to Meta, the price of the Muse Charm device is set at $299."
+    },
+    {
+      "original": "The device will come bundled with a Verizon 5G wireless plan.",
+      "ai_suggestion": "The Muse Charm will include a Verizon 5G wireless plan as part of its package."
+    }
+  ]
+}

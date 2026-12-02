@@ -1,75 +1,75 @@
 {
-  "title": "AI data center boom strains construction labor across the U.S.",
-  "date": "2026-12-01",
-  "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+  "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+  "date": "2026-12-03",
+  "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
   "isWeeklyReview": false,
-  "summary": "The rapid expansion of AI data centers in the U.S., particularly in Abilene, Texas, is significantly influencing the local economy. While the construction boom creates job opportunities and stimulates economic growth, it also presents challenges such as a shortage of skilled labor. This dual impact highlights the complexities of technological advancement on regional development, as communities navigate both the benefits and drawbacks of such rapid industrial changes.",
+  "summary": "Meta has introduced its new device, the Muse Charm, priced at $299, which aims to explore consumer interest in AI hardware. This device will be bundled with a Verizon 5G wireless plan, enhancing its connectivity features. As the tech industry evolves, Meta's initiative reflects a growing trend towards integrating artificial intelligence into everyday devices, potentially reshaping user experiences in the digital landscape.",
   "vocab": [
     {
-      "word": "boom",
-      "meaning": "급증, 호황"
+      "word": "integrate",
+      "meaning": "통합하다"
     },
     {
-      "word": "impact",
-      "meaning": "영향, 충격"
+      "word": "initiative",
+      "meaning": "주도권, 계획"
     },
     {
-      "word": "stimulate",
-      "meaning": "자극하다, 촉진하다"
+      "word": "consumer",
+      "meaning": "소비자"
     },
     {
-      "word": "shortage",
-      "meaning": "부족, 결핍"
+      "word": "explore",
+      "meaning": "탐구하다"
     },
     {
-      "word": "navigate",
-      "meaning": "이동하다, 조종하다"
+      "word": "connectivity",
+      "meaning": "연결성"
     }
   ],
   "shadowing": [
-    "The AI data center boom is reshaping local economies.",
-    "Construction projects are facing labor shortages.",
-    "Abilene is experiencing both growth and challenges.",
-    "Job opportunities are increasing in the tech sector.",
-    "Communities must adapt to rapid industrial changes."
+    "Meta has introduced its new device, the Muse Charm.",
+    "The device is priced at $299.",
+    "It aims to explore consumer interest in AI hardware.",
+    "This device will be bundled with a Verizon 5G wireless plan.",
+    "Meta's initiative reflects a growing trend towards integrating AI."
   ],
   "quizzes": [
     {
-      "question": "What is the primary focus of the article?",
+      "question": "What is the price of the Muse Charm device?",
       "options": [
-        "The impact of AI data centers on local economies",
-        "The history of construction in Texas",
-        "The future of AI technology"
+        "$199",
+        "$299",
+        "$399"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which company is providing the wireless plan for Muse Charm?",
+      "options": [
+        "AT&T",
+        "Verizon",
+        "T-Mobile"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the main purpose of the Muse Charm?",
+      "options": [
+        "To explore AI hardware interest",
+        "To replace smartphones",
+        "To provide gaming services"
       ],
       "answer": 0
-    },
-    {
-      "question": "What challenge is mentioned regarding the construction boom?",
-      "options": [
-        "Increased funding for projects",
-        "Shortage of skilled labor",
-        "Rise in property values"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "Where did CNBC travel to report on the AI data center boom?",
-      "options": [
-        "Austin, Texas",
-        "Abilene, Texas",
-        "Dallas, Texas"
-      ],
-      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "The AI data center construction boom is impacting the local economy.",
-      "ai_suggestion": "The surge in AI data center construction is affecting the regional economy."
+      "original": "Meta says the Muse Charm device will cost $299.",
+      "ai_suggestion": "According to Meta, the price of the Muse Charm device is set at $299."
     },
     {
-      "original": "Communities navigate both benefits and drawbacks of industrial changes.",
-      "ai_suggestion": "Communities are managing the advantages and disadvantages of industrial transformations."
+      "original": "The device will come bundled with a Verizon 5G wireless plan.",
+      "ai_suggestion": "The Muse Charm will include a Verizon 5G wireless plan as part of its package."
     }
   ]
 }
