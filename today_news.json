@@ -1,75 +1,75 @@
 {
-  "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-  "date": "2026-12-03",
-  "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+  "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+  "date": "2026-12-04",
+  "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
   "isWeeklyReview": false,
-  "summary": "Meta has introduced its new device, the Muse Charm, priced at $299, which aims to explore consumer interest in AI hardware. This device will be bundled with a Verizon 5G wireless plan, enhancing its connectivity features. As the tech industry evolves, Meta's initiative reflects a growing trend towards integrating artificial intelligence into everyday devices, potentially reshaping user experiences in the digital landscape.",
+  "summary": "Microsoft's recent buyout offer, which affects 60,000 workers, has garnered significant attention from corporate America as it signals a shift in workforce dynamics due to advancements in AI. This move is indicative of a broader trend where companies are likely to implement similar buyout strategies in response to the evolving economic landscape. As AI continues to reshape job markets, employees across various sectors should prepare for more frequent buyout opportunities, reflecting the changing nature of work.",
   "vocab": [
     {
-      "word": "integrate",
-      "meaning": "통합하다"
+      "word": "buyout",
+      "meaning": "매수"
     },
     {
-      "word": "initiative",
-      "meaning": "주도권, 계획"
+      "word": "workforce",
+      "meaning": "노동력"
     },
     {
-      "word": "consumer",
-      "meaning": "소비자"
+      "word": "economics",
+      "meaning": "경제학"
     },
     {
-      "word": "explore",
-      "meaning": "탐구하다"
+      "word": "rebalancing",
+      "meaning": "재조정"
     },
     {
-      "word": "connectivity",
-      "meaning": "연결성"
+      "word": "corporate",
+      "meaning": "기업의"
     }
   ],
   "shadowing": [
-    "Meta has introduced its new device, the Muse Charm.",
-    "The device is priced at $299.",
-    "It aims to explore consumer interest in AI hardware.",
-    "This device will be bundled with a Verizon 5G wireless plan.",
-    "Meta's initiative reflects a growing trend towards integrating AI."
+    "Microsoft is leading the way in workforce restructuring.",
+    "Corporate America is watching closely as changes unfold.",
+    "AI advancements are reshaping job markets significantly.",
+    "Employees should expect more buyout offers in the future.",
+    "The economic landscape is evolving rapidly due to technology."
   ],
   "quizzes": [
     {
-      "question": "What is the price of the Muse Charm device?",
+      "question": "What is the main reason for Microsoft's buyout offer?",
       "options": [
-        "$199",
-        "$299",
-        "$399"
+        "To reduce the number of employees",
+        "To adapt to AI advancements",
+        "To increase company profits"
       ],
       "answer": 1
     },
     {
-      "question": "Which company is providing the wireless plan for Muse Charm?",
+      "question": "How many workers are affected by Microsoft's buyout offer?",
       "options": [
-        "AT&T",
-        "Verizon",
-        "T-Mobile"
+        "30,000",
+        "60,000",
+        "100,000"
       ],
       "answer": 1
     },
     {
-      "question": "What is the main purpose of the Muse Charm?",
+      "question": "What should corporate employees expect in the future?",
       "options": [
-        "To explore AI hardware interest",
-        "To replace smartphones",
-        "To provide gaming services"
+        "More job security",
+        "More frequent buyout offers",
+        "Less reliance on technology"
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Meta says the Muse Charm device will cost $299.",
-      "ai_suggestion": "According to Meta, the price of the Muse Charm device is set at $299."
+      "original": "Microsoft is leading the way.",
+      "ai_suggestion": "Microsoft is at the forefront."
     },
     {
-      "original": "The device will come bundled with a Verizon 5G wireless plan.",
-      "ai_suggestion": "The Muse Charm will include a Verizon 5G wireless plan as part of its package."
+      "original": "Corporate America is watching closely.",
+      "ai_suggestion": "Corporate America is observing intently."
     }
   ]
 }
