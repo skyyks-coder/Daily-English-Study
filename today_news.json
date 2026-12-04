@@ -1,75 +1,75 @@
 {
-  "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+  "title": "Warren Buffett on the market today: 'It's tough to find values when everybody is preferring gambling'",
   "date": "2026-12-04",
-  "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+  "link": "https://www.cnbc.com/2026/07/15/warren-buffett-on-the-market-today-its-tough-to-find-values-when-everybody-is-preferring-gambling.html",
   "isWeeklyReview": false,
-  "summary": "Microsoft's recent buyout offer, which affects 60,000 workers, has garnered significant attention from corporate America as it signals a shift in workforce dynamics due to advancements in AI. This move is indicative of a broader trend where companies are likely to implement similar buyout strategies in response to the evolving economic landscape. As AI continues to reshape job markets, employees across various sectors should prepare for more frequent buyout opportunities, reflecting the changing nature of work.",
+  "summary": "Warren Buffett has expressed significant concern regarding the current state of the stock market, highlighting a shift towards speculative trading rather than traditional long-term investment strategies. He believes that this trend makes it increasingly challenging for investors to identify genuine value in the market. Buffett's critique reflects a broader apprehension about the implications of gambling-like behaviors in financial decision-making, which could undermine the foundations of prudent investing.",
   "vocab": [
     {
-      "word": "buyout",
-      "meaning": "매수"
+      "word": "speculative",
+      "meaning": "투기적인"
     },
     {
-      "word": "workforce",
-      "meaning": "노동력"
+      "word": "critical",
+      "meaning": "비판적인"
     },
     {
-      "word": "economics",
-      "meaning": "경제학"
+      "word": "investing",
+      "meaning": "투자"
     },
     {
-      "word": "rebalancing",
-      "meaning": "재조정"
+      "word": "values",
+      "meaning": "가치"
     },
     {
-      "word": "corporate",
-      "meaning": "기업의"
+      "word": "trading",
+      "meaning": "거래"
     }
   ],
   "shadowing": [
-    "Microsoft is leading the way in workforce restructuring.",
-    "Corporate America is watching closely as changes unfold.",
-    "AI advancements are reshaping job markets significantly.",
-    "Employees should expect more buyout offers in the future.",
-    "The economic landscape is evolving rapidly due to technology."
+    "It's tough to find values in the current market.",
+    "Speculative trading is becoming more prevalent.",
+    "Buffett emphasizes the importance of long-term investing.",
+    "Many investors are leaning towards gambling-like strategies.",
+    "The market is increasingly defined by short-term gains."
   ],
   "quizzes": [
     {
-      "question": "What is the main reason for Microsoft's buyout offer?",
+      "question": "What is Buffett's main concern about the stock market?",
       "options": [
-        "To reduce the number of employees",
-        "To adapt to AI advancements",
-        "To increase company profits"
+        "It's too focused on long-term investments.",
+        "It's increasingly defined by speculative trading.",
+        "It's providing too many values."
       ],
       "answer": 1
     },
     {
-      "question": "How many workers are affected by Microsoft's buyout offer?",
+      "question": "What does Buffett believe is challenging in the current market?",
       "options": [
-        "30,000",
-        "60,000",
-        "100,000"
+        "Finding genuine values.",
+        "Understanding trading strategies.",
+        "Investing in technology stocks."
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "What should corporate employees expect in the future?",
+      "question": "What behavior does Buffett compare current market trends to?",
       "options": [
-        "More job security",
-        "More frequent buyout offers",
-        "Less reliance on technology"
+        "Long-term investing.",
+        "Gambling.",
+        "Saving."
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Microsoft is leading the way.",
-      "ai_suggestion": "Microsoft is at the forefront."
+      "original": "Warren Buffett has been sharply critical of the stock market.",
+      "ai_suggestion": "Warren Buffett has expressed strong criticism towards the stock market."
     },
     {
-      "original": "Corporate America is watching closely.",
-      "ai_suggestion": "Corporate America is observing intently."
+      "original": "He says it is increasingly defined by speculative trading.",
+      "ai_suggestion": "He claims that it is becoming more characterized by speculative trading."
     }
   ]
 }
