@@ -1,75 +1,75 @@
 {
-  "title": "Warren Buffett on the market today: 'It's tough to find values when everybody is preferring gambling'",
-  "date": "2026-12-04",
-  "link": "https://www.cnbc.com/2026/07/15/warren-buffett-on-the-market-today-its-tough-to-find-values-when-everybody-is-preferring-gambling.html",
+  "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+  "date": "2026-12-05",
+  "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
   "isWeeklyReview": false,
-  "summary": "Warren Buffett has expressed significant concern regarding the current state of the stock market, highlighting a shift towards speculative trading rather than traditional long-term investment strategies. He believes that this trend makes it increasingly challenging for investors to identify genuine value in the market. Buffett's critique reflects a broader apprehension about the implications of gambling-like behaviors in financial decision-making, which could undermine the foundations of prudent investing.",
+  "summary": "The recent decline in Bitcoin's value has revealed vulnerabilities in Trump Media's newly refinanced $200 million loan. This situation arises from the potential for one of the lenders to liquidate the Bitcoin collateral backing the loan. As a result, the financial stability of Trump Media could be jeopardized, highlighting the interconnectedness of cryptocurrency markets and traditional financing. Investors and stakeholders are now closely monitoring the implications of this sell-off on the company's financial health and future operations.",
   "vocab": [
     {
-      "word": "speculative",
-      "meaning": "투기적인"
+      "word": "plunge",
+      "meaning": "급락"
     },
     {
-      "word": "critical",
-      "meaning": "비판적인"
+      "word": "liquidate",
+      "meaning": "청산하다"
     },
     {
-      "word": "investing",
-      "meaning": "투자"
+      "word": "collateral",
+      "meaning": "담보"
     },
     {
-      "word": "values",
-      "meaning": "가치"
+      "word": "vulnerabilities",
+      "meaning": "취약점"
     },
     {
-      "word": "trading",
-      "meaning": "거래"
+      "word": "interconnectedness",
+      "meaning": "상호 연결성"
     }
   ],
   "shadowing": [
-    "It's tough to find values in the current market.",
-    "Speculative trading is becoming more prevalent.",
-    "Buffett emphasizes the importance of long-term investing.",
-    "Many investors are leaning towards gambling-like strategies.",
-    "The market is increasingly defined by short-term gains."
+    "The Bitcoin market is highly volatile.",
+    "Investors are concerned about the potential losses.",
+    "Trump Media's financial strategy is under scrutiny.",
+    "Liquidation of collateral can lead to significant risks.",
+    "The sell-off has broader implications for the tech industry."
   ],
   "quizzes": [
     {
-      "question": "What is Buffett's main concern about the stock market?",
+      "question": "What is the primary risk exposed by Bitcoin's decline?",
       "options": [
-        "It's too focused on long-term investments.",
-        "It's increasingly defined by speculative trading.",
-        "It's providing too many values."
+        "Increased investment",
+        "Liquidation of collateral",
+        "Stabilization of markets"
       ],
       "answer": 1
     },
     {
-      "question": "What does Buffett believe is challenging in the current market?",
+      "question": "How much is the loan that Trump Media has refinanced?",
       "options": [
-        "Finding genuine values.",
-        "Understanding trading strategies.",
-        "Investing in technology stocks."
+        "$100 million",
+        "$200 million",
+        "$300 million"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
-      "question": "What behavior does Buffett compare current market trends to?",
+      "question": "What could happen if one of the lenders liquidates the Bitcoin?",
       "options": [
-        "Long-term investing.",
-        "Gambling.",
-        "Saving."
+        "Increased profits",
+        "Financial instability",
+        "Market growth"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Warren Buffett has been sharply critical of the stock market.",
-      "ai_suggestion": "Warren Buffett has expressed strong criticism towards the stock market."
+      "original": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt.",
+      "ai_suggestion": "The drop in Bitcoin's value revealed a vulnerability in the recently refinanced debt of Trump Media."
     },
     {
-      "original": "He says it is increasingly defined by speculative trading.",
-      "ai_suggestion": "He claims that it is becoming more characterized by speculative trading."
+      "original": "One of the lenders could liquidate the bitcoin backing a $200 million loan.",
+      "ai_suggestion": "A lender has the potential to sell off the Bitcoin that secures the $200 million loan."
     }
   ]
 }

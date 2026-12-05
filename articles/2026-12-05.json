@@ -1,0 +1,75 @@
+{
+  "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+  "date": "2026-12-05",
+  "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+  "isWeeklyReview": false,
+  "summary": "The recent decline in Bitcoin's value has revealed vulnerabilities in Trump Media's newly refinanced $200 million loan. This situation arises from the potential for one of the lenders to liquidate the Bitcoin collateral backing the loan. As a result, the financial stability of Trump Media could be jeopardized, highlighting the interconnectedness of cryptocurrency markets and traditional financing. Investors and stakeholders are now closely monitoring the implications of this sell-off on the company's financial health and future operations.",
+  "vocab": [
+    {
+      "word": "plunge",
+      "meaning": "급락"
+    },
+    {
+      "word": "liquidate",
+      "meaning": "청산하다"
+    },
+    {
+      "word": "collateral",
+      "meaning": "담보"
+    },
+    {
+      "word": "vulnerabilities",
+      "meaning": "취약점"
+    },
+    {
+      "word": "interconnectedness",
+      "meaning": "상호 연결성"
+    }
+  ],
+  "shadowing": [
+    "The Bitcoin market is highly volatile.",
+    "Investors are concerned about the potential losses.",
+    "Trump Media's financial strategy is under scrutiny.",
+    "Liquidation of collateral can lead to significant risks.",
+    "The sell-off has broader implications for the tech industry."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the primary risk exposed by Bitcoin's decline?",
+      "options": [
+        "Increased investment",
+        "Liquidation of collateral",
+        "Stabilization of markets"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How much is the loan that Trump Media has refinanced?",
+      "options": [
+        "$100 million",
+        "$200 million",
+        "$300 million"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What could happen if one of the lenders liquidates the Bitcoin?",
+      "options": [
+        "Increased profits",
+        "Financial instability",
+        "Market growth"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt.",
+      "ai_suggestion": "The drop in Bitcoin's value revealed a vulnerability in the recently refinanced debt of Trump Media."
+    },
+    {
+      "original": "One of the lenders could liquidate the bitcoin backing a $200 million loan.",
+      "ai_suggestion": "A lender has the potential to sell off the Bitcoin that secures the $200 million loan."
+    }
+  ]
+}
