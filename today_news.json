@@ -1,75 +1,75 @@
 {
-  "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-  "date": "2026-12-05",
-  "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-  "isWeeklyReview": false,
-  "summary": "The recent decline in Bitcoin's value has revealed vulnerabilities in Trump Media's newly refinanced $200 million loan. This situation arises from the potential for one of the lenders to liquidate the Bitcoin collateral backing the loan. As a result, the financial stability of Trump Media could be jeopardized, highlighting the interconnectedness of cryptocurrency markets and traditional financing. Investors and stakeholders are now closely monitoring the implications of this sell-off on the company's financial health and future operations.",
+  "title": "Weekly English Review",
+  "date": "2026-12-06",
+  "link": "",
+  "isWeeklyReview": true,
+  "summary": "This week's articles highlight significant trends in technology and finance, particularly the impact of artificial intelligence and cryptocurrency on various sectors. SAP's decision to cut jobs in favor of AI reflects a broader shift in the corporate landscape, while the construction boom of AI data centers in the U.S. presents both opportunities and challenges for local economies. Additionally, Warren Buffett's concerns about speculative trading underscore the difficulties investors face in identifying true value in the stock market, further complicated by the volatility of Bitcoin, which has implications for companies like Trump Media. These developments illustrate the interconnectedness of technology and finance in today's market.",
   "vocab": [
     {
-      "word": "plunge",
-      "meaning": "급락"
+      "word": "reshape",
+      "meaning": "재구성하다"
     },
     {
-      "word": "liquidate",
-      "meaning": "청산하다"
+      "word": "strategic",
+      "meaning": "전략적인"
     },
     {
-      "word": "collateral",
-      "meaning": "담보"
+      "word": "eliminate",
+      "meaning": "제거하다"
+    },
+    {
+      "word": "speculative",
+      "meaning": "투기적인"
     },
     {
       "word": "vulnerabilities",
       "meaning": "취약점"
-    },
-    {
-      "word": "interconnectedness",
-      "meaning": "상호 연결성"
     }
   ],
   "shadowing": [
-    "The Bitcoin market is highly volatile.",
+    "SAP is reportedly considering cutting jobs.",
+    "The AI data center boom is reshaping local economies.",
+    "Warren Buffett emphasizes the importance of long-term investing.",
     "Investors are concerned about the potential losses.",
-    "Trump Media's financial strategy is under scrutiny.",
-    "Liquidation of collateral can lead to significant risks.",
     "The sell-off has broader implications for the tech industry."
   ],
   "quizzes": [
     {
-      "question": "What is the primary risk exposed by Bitcoin's decline?",
+      "question": "How many jobs is SAP reportedly cutting?",
       "options": [
-        "Increased investment",
-        "Liquidation of collateral",
-        "Stabilization of markets"
+        "5,000",
+        "10,000",
+        "15,000"
       ],
       "answer": 1
     },
     {
-      "question": "How much is the loan that Trump Media has refinanced?",
+      "question": "What is the primary focus of the article about AI data centers?",
       "options": [
-        "$100 million",
-        "$200 million",
-        "$300 million"
+        "The impact of AI data centers on local economies",
+        "The history of construction in Texas",
+        "The future of AI technology"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "What could happen if one of the lenders liquidates the Bitcoin?",
+      "question": "What is Buffett's main concern about the stock market?",
       "options": [
-        "Increased profits",
-        "Financial instability",
-        "Market growth"
+        "It's too focused on long-term investments.",
+        "It's increasingly defined by speculative trading.",
+        "It's providing too many values."
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt.",
-      "ai_suggestion": "The drop in Bitcoin's value revealed a vulnerability in the recently refinanced debt of Trump Media."
+      "original": "SAP is reportedly considering cutting 10,000 jobs.",
+      "ai_suggestion": "SAP는 10,000개의 일자리를 줄이는 것을 검토하고 있다고 전해진다."
     },
     {
-      "original": "One of the lenders could liquidate the bitcoin backing a $200 million loan.",
-      "ai_suggestion": "A lender has the potential to sell off the Bitcoin that secures the $200 million loan."
+      "original": "Warren Buffett has expressed significant concern regarding the current state of the stock market.",
+      "ai_suggestion": "워렌 버핏은 현재 주식 시장의 상태에 대해 상당한 우려를 표명했다."
     }
   ]
 }
