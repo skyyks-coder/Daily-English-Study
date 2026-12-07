@@ -1,0 +1,75 @@
+{
+  "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+  "date": "2026-12-07",
+  "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+  "isWeeklyReview": false,
+  "summary": "Recent discussions among business leaders have highlighted the potential adverse effects of the rapid advancement of artificial intelligence on marginalized communities, particularly Black Americans. These leaders are increasingly concerned that the AI boom may exacerbate existing inequalities in the job market. The implications of AI technology could lead to significant challenges for minority workers if proactive measures are not taken to ensure equitable access to opportunities in this evolving landscape.",
+  "vocab": [
+    {
+      "word": "impact",
+      "meaning": "영향"
+    },
+    {
+      "word": "concern",
+      "meaning": "우려"
+    },
+    {
+      "word": "minority",
+      "meaning": "소수"
+    },
+    {
+      "word": "advancement",
+      "meaning": "진보"
+    },
+    {
+      "word": "equitable",
+      "meaning": "공정한"
+    }
+  ],
+  "shadowing": [
+    "Business leaders are worried about AI's impact.",
+    "The AI boom may leave some communities behind.",
+    "There is a growing concern for minority workers.",
+    "Proactive measures are needed to address inequalities.",
+    "The job market is evolving with technology."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the main concern expressed by business leaders regarding AI?",
+      "options": [
+        "It may create more jobs for everyone.",
+        "It could leave minority communities behind.",
+        "It will improve productivity for all workers."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which group is specifically mentioned as being at risk?",
+      "options": [
+        "Women",
+        "Black Americans",
+        "Older workers"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What do business leaders believe is necessary to address the challenges posed by AI?",
+      "options": [
+        "Increased automation",
+        "Proactive measures for equitable access",
+        "Less regulation on AI technology"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "ai_suggestion": "This week, business leaders voiced their worries regarding the effects of artificial intelligence on human beings, particularly within minority groups."
+    },
+    {
+      "original": "The AI boom could be leaving Black Americans behind.",
+      "ai_suggestion": "The surge in artificial intelligence may be neglecting the needs of Black Americans."
+    }
+  ]
+}

@@ -1,75 +1,75 @@
 {
-  "title": "Weekly English Review",
-  "date": "2026-12-06",
-  "link": "",
-  "isWeeklyReview": true,
-  "summary": "This week's articles highlight significant trends in technology and finance, particularly the impact of artificial intelligence and cryptocurrency on various sectors. SAP's decision to cut jobs in favor of AI reflects a broader shift in the corporate landscape, while the construction boom of AI data centers in the U.S. presents both opportunities and challenges for local economies. Additionally, Warren Buffett's concerns about speculative trading underscore the difficulties investors face in identifying true value in the stock market, further complicated by the volatility of Bitcoin, which has implications for companies like Trump Media. These developments illustrate the interconnectedness of technology and finance in today's market.",
+  "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+  "date": "2026-12-07",
+  "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+  "isWeeklyReview": false,
+  "summary": "Recent discussions among business leaders have highlighted the potential adverse effects of the rapid advancement of artificial intelligence on marginalized communities, particularly Black Americans. These leaders are increasingly concerned that the AI boom may exacerbate existing inequalities in the job market. The implications of AI technology could lead to significant challenges for minority workers if proactive measures are not taken to ensure equitable access to opportunities in this evolving landscape.",
   "vocab": [
     {
-      "word": "reshape",
-      "meaning": "재구성하다"
+      "word": "impact",
+      "meaning": "영향"
     },
     {
-      "word": "strategic",
-      "meaning": "전략적인"
+      "word": "concern",
+      "meaning": "우려"
     },
     {
-      "word": "eliminate",
-      "meaning": "제거하다"
+      "word": "minority",
+      "meaning": "소수"
     },
     {
-      "word": "speculative",
-      "meaning": "투기적인"
+      "word": "advancement",
+      "meaning": "진보"
     },
     {
-      "word": "vulnerabilities",
-      "meaning": "취약점"
+      "word": "equitable",
+      "meaning": "공정한"
     }
   ],
   "shadowing": [
-    "SAP is reportedly considering cutting jobs.",
-    "The AI data center boom is reshaping local economies.",
-    "Warren Buffett emphasizes the importance of long-term investing.",
-    "Investors are concerned about the potential losses.",
-    "The sell-off has broader implications for the tech industry."
+    "Business leaders are worried about AI's impact.",
+    "The AI boom may leave some communities behind.",
+    "There is a growing concern for minority workers.",
+    "Proactive measures are needed to address inequalities.",
+    "The job market is evolving with technology."
   ],
   "quizzes": [
     {
-      "question": "How many jobs is SAP reportedly cutting?",
+      "question": "What is the main concern expressed by business leaders regarding AI?",
       "options": [
-        "5,000",
-        "10,000",
-        "15,000"
+        "It may create more jobs for everyone.",
+        "It could leave minority communities behind.",
+        "It will improve productivity for all workers."
       ],
       "answer": 1
     },
     {
-      "question": "What is the primary focus of the article about AI data centers?",
+      "question": "Which group is specifically mentioned as being at risk?",
       "options": [
-        "The impact of AI data centers on local economies",
-        "The history of construction in Texas",
-        "The future of AI technology"
+        "Women",
+        "Black Americans",
+        "Older workers"
       ],
-      "answer": 0
+      "answer": 1
     },
     {
-      "question": "What is Buffett's main concern about the stock market?",
+      "question": "What do business leaders believe is necessary to address the challenges posed by AI?",
       "options": [
-        "It's too focused on long-term investments.",
-        "It's increasingly defined by speculative trading.",
-        "It's providing too many values."
+        "Increased automation",
+        "Proactive measures for equitable access",
+        "Less regulation on AI technology"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "SAP is reportedly considering cutting 10,000 jobs.",
-      "ai_suggestion": "SAP는 10,000개의 일자리를 줄이는 것을 검토하고 있다고 전해진다."
+      "original": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "ai_suggestion": "This week, business leaders voiced their worries regarding the effects of artificial intelligence on human beings, particularly within minority groups."
     },
     {
-      "original": "Warren Buffett has expressed significant concern regarding the current state of the stock market.",
-      "ai_suggestion": "워렌 버핏은 현재 주식 시장의 상태에 대해 상당한 우려를 표명했다."
+      "original": "The AI boom could be leaving Black Americans behind.",
+      "ai_suggestion": "The surge in artificial intelligence may be neglecting the needs of Black Americans."
     }
   ]
 }
