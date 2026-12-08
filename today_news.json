@@ -1,75 +1,75 @@
 {
-  "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-  "date": "2026-12-07",
-  "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+  "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+  "date": "2026-12-08",
+  "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
   "isWeeklyReview": false,
-  "summary": "Recent discussions among business leaders have highlighted the potential adverse effects of the rapid advancement of artificial intelligence on marginalized communities, particularly Black Americans. These leaders are increasingly concerned that the AI boom may exacerbate existing inequalities in the job market. The implications of AI technology could lead to significant challenges for minority workers if proactive measures are not taken to ensure equitable access to opportunities in this evolving landscape.",
+  "summary": "The recent trend of 'granny core' has emerged as a popular alternative for consumers seeking budget-friendly hobbies amidst rising leisure costs, often referred to as 'funflation'. This phenomenon highlights a shift towards nostalgic and simpler pastimes, as individuals, particularly younger generations, forgo expensive activities such as travel and dining out. By embracing these traditional hobbies, consumers are not only saving money but also finding joy in activities that foster creativity and connection.",
   "vocab": [
     {
-      "word": "impact",
-      "meaning": "영향"
+      "word": "trend",
+      "meaning": "경향"
     },
     {
-      "word": "concern",
-      "meaning": "우려"
+      "word": "nostalgic",
+      "meaning": "향수를 불러일으키는"
     },
     {
-      "word": "minority",
-      "meaning": "소수"
+      "word": "alternative",
+      "meaning": "대안"
     },
     {
-      "word": "advancement",
-      "meaning": "진보"
+      "word": "budget-friendly",
+      "meaning": "예산 친화적인"
     },
     {
-      "word": "equitable",
-      "meaning": "공정한"
+      "word": "pastime",
+      "meaning": "여가 활동"
     }
   ],
   "shadowing": [
-    "Business leaders are worried about AI's impact.",
-    "The AI boom may leave some communities behind.",
-    "There is a growing concern for minority workers.",
-    "Proactive measures are needed to address inequalities.",
-    "The job market is evolving with technology."
+    "The hobby economy is evolving rapidly.",
+    "Consumers are looking for cost-effective leisure activities.",
+    "Granny core emphasizes simplicity and nostalgia.",
+    "Funflation is impacting spending habits significantly.",
+    "Many are rediscovering traditional hobbies."
   ],
   "quizzes": [
     {
-      "question": "What is the main concern expressed by business leaders regarding AI?",
+      "question": "What is 'granny core' primarily associated with?",
       "options": [
-        "It may create more jobs for everyone.",
-        "It could leave minority communities behind.",
-        "It will improve productivity for all workers."
+        "Expensive travel options",
+        "Budget-friendly hobbies",
+        "High-end dining experiences"
       ],
       "answer": 1
     },
     {
-      "question": "Which group is specifically mentioned as being at risk?",
+      "question": "Which generation is particularly embracing 'granny core' hobbies?",
       "options": [
-        "Women",
-        "Black Americans",
-        "Older workers"
+        "Baby boomers",
+        "Gen X",
+        "Gen Z"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
-      "question": "What do business leaders believe is necessary to address the challenges posed by AI?",
+      "question": "What is a major factor driving the popularity of 'granny core'?",
       "options": [
-        "Increased automation",
-        "Proactive measures for equitable access",
-        "Less regulation on AI technology"
+        "Increased disposable income",
+        "Rising costs of leisure activities",
+        "A decline in interest in hobbies"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-      "ai_suggestion": "This week, business leaders voiced their worries regarding the effects of artificial intelligence on human beings, particularly within minority groups."
+      "original": "Some consumers are opting in to 'granny core' hobbies as a trade-off for more expensive leisure activities.",
+      "ai_suggestion": "Certain consumers are choosing 'granny core' hobbies instead of pricier leisure activities."
     },
     {
-      "original": "The AI boom could be leaving Black Americans behind.",
-      "ai_suggestion": "The surge in artificial intelligence may be neglecting the needs of Black Americans."
+      "original": "This phenomenon highlights a shift towards nostalgic and simpler pastimes.",
+      "ai_suggestion": "This trend underscores a movement towards simpler and more nostalgic hobbies."
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+  "date": "2026-12-08",
+  "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+  "isWeeklyReview": false,
+  "summary": "The recent trend of 'granny core' has emerged as a popular alternative for consumers seeking budget-friendly hobbies amidst rising leisure costs, often referred to as 'funflation'. This phenomenon highlights a shift towards nostalgic and simpler pastimes, as individuals, particularly younger generations, forgo expensive activities such as travel and dining out. By embracing these traditional hobbies, consumers are not only saving money but also finding joy in activities that foster creativity and connection.",
+  "vocab": [
+    {
+      "word": "trend",
+      "meaning": "경향"
+    },
+    {
+      "word": "nostalgic",
+      "meaning": "향수를 불러일으키는"
+    },
+    {
+      "word": "alternative",
+      "meaning": "대안"
+    },
+    {
+      "word": "budget-friendly",
+      "meaning": "예산 친화적인"
+    },
+    {
+      "word": "pastime",
+      "meaning": "여가 활동"
+    }
+  ],
+  "shadowing": [
+    "The hobby economy is evolving rapidly.",
+    "Consumers are looking for cost-effective leisure activities.",
+    "Granny core emphasizes simplicity and nostalgia.",
+    "Funflation is impacting spending habits significantly.",
+    "Many are rediscovering traditional hobbies."
+  ],
+  "quizzes": [
+    {
+      "question": "What is 'granny core' primarily associated with?",
+      "options": [
+        "Expensive travel options",
+        "Budget-friendly hobbies",
+        "High-end dining experiences"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which generation is particularly embracing 'granny core' hobbies?",
+      "options": [
+        "Baby boomers",
+        "Gen X",
+        "Gen Z"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is a major factor driving the popularity of 'granny core'?",
+      "options": [
+        "Increased disposable income",
+        "Rising costs of leisure activities",
+        "A decline in interest in hobbies"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Some consumers are opting in to 'granny core' hobbies as a trade-off for more expensive leisure activities.",
+      "ai_suggestion": "Certain consumers are choosing 'granny core' hobbies instead of pricier leisure activities."
+    },
+    {
+      "original": "This phenomenon highlights a shift towards nostalgic and simpler pastimes.",
+      "ai_suggestion": "This trend underscores a movement towards simpler and more nostalgic hobbies."
+    }
+  ]
+}
