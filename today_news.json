@@ -1,75 +1,75 @@
 {
-  "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-  "date": "2026-12-08",
-  "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+  "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+  "date": "2026-12-09",
+  "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
   "isWeeklyReview": false,
-  "summary": "The recent trend of 'granny core' has emerged as a popular alternative for consumers seeking budget-friendly hobbies amidst rising leisure costs, often referred to as 'funflation'. This phenomenon highlights a shift towards nostalgic and simpler pastimes, as individuals, particularly younger generations, forgo expensive activities such as travel and dining out. By embracing these traditional hobbies, consumers are not only saving money but also finding joy in activities that foster creativity and connection.",
+  "summary": "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war in Ukraine during the winter months. He asserts that U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring. This assessment implies that Ukraine is anticipated to endure yet another harsh winter amidst the conflict, reflecting the ongoing complexities of the situation.",
   "vocab": [
     {
-      "word": "trend",
-      "meaning": "경향"
+      "word": "withstand",
+      "meaning": "견디다"
     },
     {
-      "word": "nostalgic",
-      "meaning": "향수를 불러일으키는"
+      "word": "frontline",
+      "meaning": "최전선"
     },
     {
-      "word": "alternative",
-      "meaning": "대안"
+      "word": "conclude",
+      "meaning": "결론짓다"
     },
     {
-      "word": "budget-friendly",
-      "meaning": "예산 친화적인"
+      "word": "assessment",
+      "meaning": "평가"
     },
     {
-      "word": "pastime",
-      "meaning": "여가 활동"
+      "word": "complexities",
+      "meaning": "복잡성"
     }
   ],
   "shadowing": [
-    "The hobby economy is evolving rapidly.",
-    "Consumers are looking for cost-effective leisure activities.",
-    "Granny core emphasizes simplicity and nostalgia.",
-    "Funflation is impacting spending habits significantly.",
-    "Many are rediscovering traditional hobbies."
+    "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war.",
+    "U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring.",
+    "This assessment implies that Ukraine is anticipated to endure yet another harsh winter.",
+    "The ongoing complexities of the situation reflect the challenges faced by both sides.",
+    "Ukraine's resilience will be tested as the conflict continues into the colder months."
   ],
   "quizzes": [
     {
-      "question": "What is 'granny core' primarily associated with?",
+      "question": "What does CIA Director Ratcliffe believe about the war in Ukraine this winter?",
       "options": [
-        "Expensive travel options",
-        "Budget-friendly hobbies",
-        "High-end dining experiences"
+        "It will end soon.",
+        "It will continue.",
+        "It will escalate."
       ],
       "answer": 1
     },
     {
-      "question": "Which generation is particularly embracing 'granny core' hobbies?",
+      "question": "What does U.S. intelligence predict for the frontline by spring?",
       "options": [
-        "Baby boomers",
-        "Gen X",
-        "Gen Z"
+        "Significant changes.",
+        "Little change.",
+        "A complete stalemate."
       ],
-      "answer": 2
+      "answer": 1
     },
     {
-      "question": "What is a major factor driving the popularity of 'granny core'?",
+      "question": "What is expected of Ukraine during the winter according to Ratcliffe?",
       "options": [
-        "Increased disposable income",
-        "Rising costs of leisure activities",
-        "A decline in interest in hobbies"
+        "To thrive.",
+        "To withstand.",
+        "To surrender."
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Some consumers are opting in to 'granny core' hobbies as a trade-off for more expensive leisure activities.",
-      "ai_suggestion": "Certain consumers are choosing 'granny core' hobbies instead of pricier leisure activities."
+      "original": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter.",
+      "ai_suggestion": "John Ratcliffe, the CIA Director, expressed his expectation that Ukraine will endure another winter."
     },
     {
-      "original": "This phenomenon highlights a shift towards nostalgic and simpler pastimes.",
-      "ai_suggestion": "This trend underscores a movement towards simpler and more nostalgic hobbies."
+      "original": "U.S. intelligence points to little change on the frontline by spring.",
+      "ai_suggestion": "According to U.S. intelligence, there is likely to be minimal change on the frontline by the time spring arrives."
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+  "date": "2026-12-09",
+  "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+  "isWeeklyReview": false,
+  "summary": "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war in Ukraine during the winter months. He asserts that U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring. This assessment implies that Ukraine is anticipated to endure yet another harsh winter amidst the conflict, reflecting the ongoing complexities of the situation.",
+  "vocab": [
+    {
+      "word": "withstand",
+      "meaning": "견디다"
+    },
+    {
+      "word": "frontline",
+      "meaning": "최전선"
+    },
+    {
+      "word": "conclude",
+      "meaning": "결론짓다"
+    },
+    {
+      "word": "assessment",
+      "meaning": "평가"
+    },
+    {
+      "word": "complexities",
+      "meaning": "복잡성"
+    }
+  ],
+  "shadowing": [
+    "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war.",
+    "U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring.",
+    "This assessment implies that Ukraine is anticipated to endure yet another harsh winter.",
+    "The ongoing complexities of the situation reflect the challenges faced by both sides.",
+    "Ukraine's resilience will be tested as the conflict continues into the colder months."
+  ],
+  "quizzes": [
+    {
+      "question": "What does CIA Director Ratcliffe believe about the war in Ukraine this winter?",
+      "options": [
+        "It will end soon.",
+        "It will continue.",
+        "It will escalate."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does U.S. intelligence predict for the frontline by spring?",
+      "options": [
+        "Significant changes.",
+        "Little change.",
+        "A complete stalemate."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is expected of Ukraine during the winter according to Ratcliffe?",
+      "options": [
+        "To thrive.",
+        "To withstand.",
+        "To surrender."
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter.",
+      "ai_suggestion": "John Ratcliffe, the CIA Director, expressed his expectation that Ukraine will endure another winter."
+    },
+    {
+      "original": "U.S. intelligence points to little change on the frontline by spring.",
+      "ai_suggestion": "According to U.S. intelligence, there is likely to be minimal change on the frontline by the time spring arrives."
+    }
+  ]
+}
