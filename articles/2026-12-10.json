@@ -1,0 +1,75 @@
+{
+  "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "date": "2026-12-10",
+  "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "isWeeklyReview": false,
+  "summary": "The upcoming CPI inflation report, scheduled for release on Thursday, is anticipated to reveal a slight decline in the consumer price index by 0.1%. This monthly assessment plays a crucial role in understanding inflation trends and their implications for the economy. Analysts are closely monitoring this report as it could influence monetary policy decisions moving forward.",
+  "vocab": [
+    {
+      "word": "inflation",
+      "meaning": "인플레이션"
+    },
+    {
+      "word": "consumer",
+      "meaning": "소비자"
+    },
+    {
+      "word": "index",
+      "meaning": "지수"
+    },
+    {
+      "word": "decline",
+      "meaning": "감소"
+    },
+    {
+      "word": "assessment",
+      "meaning": "평가"
+    }
+  ],
+  "shadowing": [
+    "The CPI report is crucial for economic analysis.",
+    "A decline in inflation can affect consumer spending.",
+    "Analysts predict various outcomes based on the report.",
+    "The report is released monthly to track price changes.",
+    "Monetary policy may shift in response to inflation data."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the expected change in the CPI according to the report?",
+      "options": [
+        "A rise of 0.1%",
+        "A decline of 0.1%",
+        "No change"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "When will the CPI inflation report be released?",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why is the CPI report important?",
+      "options": [
+        "It tracks consumer behavior.",
+        "It influences monetary policy.",
+        "It predicts stock market trends."
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "ai_suggestion": "The monthly analysis of the consumer price index is projected to indicate a primary decrease of 0.1%."
+    },
+    {
+      "original": "Analysts are closely monitoring this report as it could influence monetary policy decisions moving forward.",
+      "ai_suggestion": "Experts are paying close attention to this report since it may impact future monetary policy choices."
+    }
+  ]
+}

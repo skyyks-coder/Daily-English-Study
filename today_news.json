@@ -1,75 +1,75 @@
 {
-  "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-  "date": "2026-12-09",
-  "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+  "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "date": "2026-12-10",
+  "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
   "isWeeklyReview": false,
-  "summary": "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war in Ukraine during the winter months. He asserts that U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring. This assessment implies that Ukraine is anticipated to endure yet another harsh winter amidst the conflict, reflecting the ongoing complexities of the situation.",
+  "summary": "The upcoming CPI inflation report, scheduled for release on Thursday, is anticipated to reveal a slight decline in the consumer price index by 0.1%. This monthly assessment plays a crucial role in understanding inflation trends and their implications for the economy. Analysts are closely monitoring this report as it could influence monetary policy decisions moving forward.",
   "vocab": [
     {
-      "word": "withstand",
-      "meaning": "견디다"
+      "word": "inflation",
+      "meaning": "인플레이션"
     },
     {
-      "word": "frontline",
-      "meaning": "최전선"
+      "word": "consumer",
+      "meaning": "소비자"
     },
     {
-      "word": "conclude",
-      "meaning": "결론짓다"
+      "word": "index",
+      "meaning": "지수"
+    },
+    {
+      "word": "decline",
+      "meaning": "감소"
     },
     {
       "word": "assessment",
       "meaning": "평가"
-    },
-    {
-      "word": "complexities",
-      "meaning": "복잡성"
     }
   ],
   "shadowing": [
-    "CIA Director John Ratcliffe has indicated that he believes President Putin is unlikely to conclude the ongoing war.",
-    "U.S. intelligence suggests minimal alterations on the battlefield are expected by the arrival of spring.",
-    "This assessment implies that Ukraine is anticipated to endure yet another harsh winter.",
-    "The ongoing complexities of the situation reflect the challenges faced by both sides.",
-    "Ukraine's resilience will be tested as the conflict continues into the colder months."
+    "The CPI report is crucial for economic analysis.",
+    "A decline in inflation can affect consumer spending.",
+    "Analysts predict various outcomes based on the report.",
+    "The report is released monthly to track price changes.",
+    "Monetary policy may shift in response to inflation data."
   ],
   "quizzes": [
     {
-      "question": "What does CIA Director Ratcliffe believe about the war in Ukraine this winter?",
+      "question": "What is the expected change in the CPI according to the report?",
       "options": [
-        "It will end soon.",
-        "It will continue.",
-        "It will escalate."
+        "A rise of 0.1%",
+        "A decline of 0.1%",
+        "No change"
       ],
       "answer": 1
     },
     {
-      "question": "What does U.S. intelligence predict for the frontline by spring?",
+      "question": "When will the CPI inflation report be released?",
       "options": [
-        "Significant changes.",
-        "Little change.",
-        "A complete stalemate."
+        "Wednesday",
+        "Thursday",
+        "Friday"
       ],
       "answer": 1
     },
     {
-      "question": "What is expected of Ukraine during the winter according to Ratcliffe?",
+      "question": "Why is the CPI report important?",
       "options": [
-        "To thrive.",
-        "To withstand.",
-        "To surrender."
+        "It tracks consumer behavior.",
+        "It influences monetary policy.",
+        "It predicts stock market trends."
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter.",
-      "ai_suggestion": "John Ratcliffe, the CIA Director, expressed his expectation that Ukraine will endure another winter."
+      "original": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "ai_suggestion": "The monthly analysis of the consumer price index is projected to indicate a primary decrease of 0.1%."
     },
     {
-      "original": "U.S. intelligence points to little change on the frontline by spring.",
-      "ai_suggestion": "According to U.S. intelligence, there is likely to be minimal change on the frontline by the time spring arrives."
+      "original": "Analysts are closely monitoring this report as it could influence monetary policy decisions moving forward.",
+      "ai_suggestion": "Experts are paying close attention to this report since it may impact future monetary policy choices."
     }
   ]
 }
