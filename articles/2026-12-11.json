@@ -1,0 +1,75 @@
+{
+  "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+  "date": "2026-12-11",
+  "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+  "isWeeklyReview": false,
+  "summary": "In a recent statement, former President Trump expressed his support for Federal Reserve Chairman Kevin Warsh, emphasizing the need for decisive action regarding interest rates. Despite this endorsement, Trump subtly conveyed his dissatisfaction with the Fed's current direction, suggesting that Warsh may be hesitant to confront the board. This tension reflects the ongoing complexities within the U.S. economy as policymakers navigate challenging financial landscapes. Trump's remarks highlight the intricate relationship between political figures and economic decision-makers, particularly in times of uncertainty.",
+  "vocab": [
+    {
+      "word": "decisive",
+      "meaning": "결정적인"
+    },
+    {
+      "word": "dissatisfaction",
+      "meaning": "불만"
+    },
+    {
+      "word": "tension",
+      "meaning": "긴장"
+    },
+    {
+      "word": "navigate",
+      "meaning": "항해하다"
+    },
+    {
+      "word": "endorsement",
+      "meaning": "지지"
+    }
+  ],
+  "shadowing": [
+    "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh.",
+    "He hints at new shades of discontent regarding the Fed's actions.",
+    "This situation reflects the complexities within the U.S. economy.",
+    "Policymakers are navigating challenging financial landscapes.",
+    "Trump's remarks highlight the relationship between political figures and economic decision-makers."
+  ],
+  "quizzes": [
+    {
+      "question": "What does Trump express towards Chairman Warsh?",
+      "options": [
+        "Disapproval",
+        "Support",
+        "Indifference"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the main topic of Trump's comments?",
+      "options": [
+        "Foreign Policy",
+        "Interest Rates",
+        "Healthcare"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does Trump suggest about Warsh's approach?",
+      "options": [
+        "He is very aggressive.",
+        "He is hesitant.",
+        "He is very supportive."
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh.",
+      "ai_suggestion": "Trump's recent statements regarding the Fed's interest rate choices indicate his support for Chairman Kevin Warsh."
+    },
+    {
+      "original": "Despite this endorsement, Trump subtly conveyed his dissatisfaction with the Fed's current direction.",
+      "ai_suggestion": "Even with this backing, Trump indirectly expressed his discontent with the Fed's present trajectory."
+    }
+  ]
+}
