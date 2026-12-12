@@ -1,0 +1,75 @@
+{
+  "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+  "date": "2026-12-12",
+  "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+  "isWeeklyReview": false,
+  "summary": "Kalshi has emerged as a significant platform for block trades, particularly in the realm of sports contracts. A recent analysis by CNBC highlights that institutions are increasingly utilizing this platform to hedge against risks associated with specific events. This trend underscores the growing intersection of finance and sports, as market participants seek innovative ways to manage uncertainties in event outcomes.",
+  "vocab": [
+    {
+      "word": "concentration",
+      "meaning": "집중, 밀집"
+    },
+    {
+      "word": "hedge",
+      "meaning": "위험 회피, 헤지"
+    },
+    {
+      "word": "institution",
+      "meaning": "기관, 단체"
+    },
+    {
+      "word": "analysis",
+      "meaning": "분석"
+    },
+    {
+      "word": "contracts",
+      "meaning": "계약"
+    }
+  ],
+  "shadowing": [
+    "Kalshi has emerged as a significant platform.",
+    "Institutions are increasingly utilizing this platform.",
+    "This trend underscores the growing intersection of finance and sports.",
+    "Market participants seek innovative ways to manage uncertainties.",
+    "A recent analysis by CNBC highlights key findings."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the primary focus of Kalshi's block trades?",
+      "options": [
+        "Sports contracts",
+        "Real estate contracts",
+        "Stock market trades"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Who is using Kalshi's platform to hedge risks?",
+      "options": [
+        "Individuals",
+        "Institutions",
+        "Governments"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What type of risks are being hedged on Kalshi?",
+      "options": [
+        "Event-specific risks",
+        "Market-wide risks",
+        "Currency risks"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Kalshi has emerged as a significant platform for block trades.",
+      "ai_suggestion": "Kalshi has become an important venue for block trading."
+    },
+    {
+      "original": "Institutions are increasingly utilizing this platform.",
+      "ai_suggestion": "Organizations are progressively making use of this platform."
+    }
+  ]
+}

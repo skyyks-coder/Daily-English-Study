@@ -1,75 +1,75 @@
 {
-  "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-  "date": "2026-12-11",
-  "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+  "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+  "date": "2026-12-12",
+  "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
   "isWeeklyReview": false,
-  "summary": "In a recent statement, former President Trump expressed his support for Federal Reserve Chairman Kevin Warsh, emphasizing the need for decisive action regarding interest rates. Despite this endorsement, Trump subtly conveyed his dissatisfaction with the Fed's current direction, suggesting that Warsh may be hesitant to confront the board. This tension reflects the ongoing complexities within the U.S. economy as policymakers navigate challenging financial landscapes. Trump's remarks highlight the intricate relationship between political figures and economic decision-makers, particularly in times of uncertainty.",
+  "summary": "Kalshi has emerged as a significant platform for block trades, particularly in the realm of sports contracts. A recent analysis by CNBC highlights that institutions are increasingly utilizing this platform to hedge against risks associated with specific events. This trend underscores the growing intersection of finance and sports, as market participants seek innovative ways to manage uncertainties in event outcomes.",
   "vocab": [
     {
-      "word": "decisive",
-      "meaning": "결정적인"
+      "word": "concentration",
+      "meaning": "집중, 밀집"
     },
     {
-      "word": "dissatisfaction",
-      "meaning": "불만"
+      "word": "hedge",
+      "meaning": "위험 회피, 헤지"
     },
     {
-      "word": "tension",
-      "meaning": "긴장"
+      "word": "institution",
+      "meaning": "기관, 단체"
     },
     {
-      "word": "navigate",
-      "meaning": "항해하다"
+      "word": "analysis",
+      "meaning": "분석"
     },
     {
-      "word": "endorsement",
-      "meaning": "지지"
+      "word": "contracts",
+      "meaning": "계약"
     }
   ],
   "shadowing": [
-    "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh.",
-    "He hints at new shades of discontent regarding the Fed's actions.",
-    "This situation reflects the complexities within the U.S. economy.",
-    "Policymakers are navigating challenging financial landscapes.",
-    "Trump's remarks highlight the relationship between political figures and economic decision-makers."
+    "Kalshi has emerged as a significant platform.",
+    "Institutions are increasingly utilizing this platform.",
+    "This trend underscores the growing intersection of finance and sports.",
+    "Market participants seek innovative ways to manage uncertainties.",
+    "A recent analysis by CNBC highlights key findings."
   ],
   "quizzes": [
     {
-      "question": "What does Trump express towards Chairman Warsh?",
+      "question": "What is the primary focus of Kalshi's block trades?",
       "options": [
-        "Disapproval",
-        "Support",
-        "Indifference"
+        "Sports contracts",
+        "Real estate contracts",
+        "Stock market trades"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Who is using Kalshi's platform to hedge risks?",
+      "options": [
+        "Individuals",
+        "Institutions",
+        "Governments"
       ],
       "answer": 1
     },
     {
-      "question": "What is the main topic of Trump's comments?",
+      "question": "What type of risks are being hedged on Kalshi?",
       "options": [
-        "Foreign Policy",
-        "Interest Rates",
-        "Healthcare"
+        "Event-specific risks",
+        "Market-wide risks",
+        "Currency risks"
       ],
-      "answer": 1
-    },
-    {
-      "question": "What does Trump suggest about Warsh's approach?",
-      "options": [
-        "He is very aggressive.",
-        "He is hesitant.",
-        "He is very supportive."
-      ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh.",
-      "ai_suggestion": "Trump's recent statements regarding the Fed's interest rate choices indicate his support for Chairman Kevin Warsh."
+      "original": "Kalshi has emerged as a significant platform for block trades.",
+      "ai_suggestion": "Kalshi has become an important venue for block trading."
     },
     {
-      "original": "Despite this endorsement, Trump subtly conveyed his dissatisfaction with the Fed's current direction.",
-      "ai_suggestion": "Even with this backing, Trump indirectly expressed his discontent with the Fed's present trajectory."
+      "original": "Institutions are increasingly utilizing this platform.",
+      "ai_suggestion": "Organizations are progressively making use of this platform."
     }
   ]
 }
