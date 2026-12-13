@@ -1,75 +1,75 @@
 {
-  "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-  "date": "2026-12-12",
-  "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-  "isWeeklyReview": false,
-  "summary": "Kalshi has emerged as a significant platform for block trades, particularly in the realm of sports contracts. A recent analysis by CNBC highlights that institutions are increasingly utilizing this platform to hedge against risks associated with specific events. This trend underscores the growing intersection of finance and sports, as market participants seek innovative ways to manage uncertainties in event outcomes.",
+  "title": "Weekly English Review",
+  "date": "2026-12-13",
+  "link": "",
+  "isWeeklyReview": true,
+  "summary": "This week's news highlights significant concerns regarding the impact of artificial intelligence on marginalized communities, particularly Black Americans, as business leaders warn of potential job market inequalities. Additionally, the rise of 'granny core' as a budget-friendly hobby trend reflects changing consumer behavior amidst rising leisure costs. In international affairs, CIA Director John Ratcliffe predicts that the Ukraine conflict will persist through winter, while the upcoming CPI inflation report is expected to show a slight decline, influencing future monetary policy. Furthermore, former President Trump expresses support for Federal Reserve Chairman Warsh, indicating complexities in economic decision-making. Lastly, Kalshi emerges as a notable platform for block trades, particularly in sports contracts, as institutions seek to hedge risks associated with event outcomes.",
   "vocab": [
     {
-      "word": "concentration",
-      "meaning": "집중, 밀집"
+      "word": "impact",
+      "meaning": "영향"
     },
     {
-      "word": "hedge",
-      "meaning": "위험 회피, 헤지"
+      "word": "concern",
+      "meaning": "우려"
     },
     {
-      "word": "institution",
-      "meaning": "기관, 단체"
+      "word": "minority",
+      "meaning": "소수"
     },
     {
-      "word": "analysis",
-      "meaning": "분석"
+      "word": "advancement",
+      "meaning": "진보"
     },
     {
-      "word": "contracts",
-      "meaning": "계약"
+      "word": "equitable",
+      "meaning": "공정한"
     }
   ],
   "shadowing": [
-    "Kalshi has emerged as a significant platform.",
-    "Institutions are increasingly utilizing this platform.",
-    "This trend underscores the growing intersection of finance and sports.",
-    "Market participants seek innovative ways to manage uncertainties.",
-    "A recent analysis by CNBC highlights key findings."
+    "Business leaders are worried about AI's impact.",
+    "The AI boom may leave some communities behind.",
+    "There is a growing concern for minority workers.",
+    "Proactive measures are needed to address inequalities.",
+    "The job market is evolving with technology."
   ],
   "quizzes": [
     {
-      "question": "What is the primary focus of Kalshi's block trades?",
+      "question": "What is the main concern expressed by business leaders regarding AI?",
       "options": [
-        "Sports contracts",
-        "Real estate contracts",
-        "Stock market trades"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "Who is using Kalshi's platform to hedge risks?",
-      "options": [
-        "Individuals",
-        "Institutions",
-        "Governments"
+        "It may create more jobs for everyone.",
+        "It could leave minority communities behind.",
+        "It will improve productivity for all workers."
       ],
       "answer": 1
     },
     {
-      "question": "What type of risks are being hedged on Kalshi?",
+      "question": "Which group is specifically mentioned as being at risk?",
       "options": [
-        "Event-specific risks",
-        "Market-wide risks",
-        "Currency risks"
+        "Women",
+        "Black Americans",
+        "Older workers"
       ],
-      "answer": 0
+      "answer": 1
+    },
+    {
+      "question": "What do business leaders believe is necessary to address the challenges posed by AI?",
+      "options": [
+        "Increased automation",
+        "Proactive measures for equitable access",
+        "Less regulation on AI technology"
+      ],
+      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Kalshi has emerged as a significant platform for block trades.",
-      "ai_suggestion": "Kalshi has become an important venue for block trading."
+      "original": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "ai_suggestion": "This week, business leaders voiced their worries regarding the effects of artificial intelligence on human beings, particularly within minority groups."
     },
     {
-      "original": "Institutions are increasingly utilizing this platform.",
-      "ai_suggestion": "Organizations are progressively making use of this platform."
+      "original": "The AI boom could be leaving Black Americans behind.",
+      "ai_suggestion": "The surge in artificial intelligence may be neglecting the needs of Black Americans."
     }
   ]
 }
