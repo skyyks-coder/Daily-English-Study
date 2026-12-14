@@ -1,75 +1,75 @@
 {
-  "title": "Weekly English Review",
-  "date": "2026-12-13",
-  "link": "",
-  "isWeeklyReview": true,
-  "summary": "This week's news highlights significant concerns regarding the impact of artificial intelligence on marginalized communities, particularly Black Americans, as business leaders warn of potential job market inequalities. Additionally, the rise of 'granny core' as a budget-friendly hobby trend reflects changing consumer behavior amidst rising leisure costs. In international affairs, CIA Director John Ratcliffe predicts that the Ukraine conflict will persist through winter, while the upcoming CPI inflation report is expected to show a slight decline, influencing future monetary policy. Furthermore, former President Trump expresses support for Federal Reserve Chairman Warsh, indicating complexities in economic decision-making. Lastly, Kalshi emerges as a notable platform for block trades, particularly in sports contracts, as institutions seek to hedge risks associated with event outcomes.",
+  "title": "AI is changing how shoppers find gifts this holiday season",
+  "date": "2026-12-14",
+  "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+  "isWeeklyReview": false,
+  "summary": "The integration of artificial intelligence into shopping experiences is significantly transforming consumer behavior during the holiday season. Shoppers are increasingly utilizing AI tools to discover and select gifts, which alters their interactions with retailers. This shift not only enhances the efficiency of the shopping process but also influences the types of products that gain visibility in the market. As a result, retailers must adapt their strategies to meet the evolving preferences of tech-savvy consumers. Ultimately, AI is reshaping the landscape of holiday retailing in profound ways.",
   "vocab": [
     {
-      "word": "impact",
-      "meaning": "영향"
+      "word": "integration",
+      "meaning": "통합"
     },
     {
-      "word": "concern",
-      "meaning": "우려"
+      "word": "transforming",
+      "meaning": "변화시키는"
     },
     {
-      "word": "minority",
-      "meaning": "소수"
+      "word": "interactions",
+      "meaning": "상호작용"
     },
     {
-      "word": "advancement",
-      "meaning": "진보"
+      "word": "visibility",
+      "meaning": "가시성"
     },
     {
-      "word": "equitable",
-      "meaning": "공정한"
+      "word": "strategies",
+      "meaning": "전략"
     }
   ],
   "shadowing": [
-    "Business leaders are worried about AI's impact.",
-    "The AI boom may leave some communities behind.",
-    "There is a growing concern for minority workers.",
-    "Proactive measures are needed to address inequalities.",
-    "The job market is evolving with technology."
+    "The integration of artificial intelligence into shopping experiences is significant.",
+    "Shoppers are increasingly utilizing AI tools to discover gifts.",
+    "This shift alters interactions with retailers and their products.",
+    "Retailers must adapt their strategies to meet evolving preferences.",
+    "AI is reshaping the landscape of holiday retailing."
   ],
   "quizzes": [
     {
-      "question": "What is the main concern expressed by business leaders regarding AI?",
+      "question": "What is changing the way shoppers find gifts this holiday season?",
       "options": [
-        "It may create more jobs for everyone.",
-        "It could leave minority communities behind.",
-        "It will improve productivity for all workers."
+        "Increased advertising",
+        "Artificial intelligence",
+        "Social media trends"
       ],
       "answer": 1
     },
     {
-      "question": "Which group is specifically mentioned as being at risk?",
+      "question": "How are consumers interacting with retailers according to the article?",
       "options": [
-        "Women",
-        "Black Americans",
-        "Older workers"
+        "Less frequently",
+        "More efficiently",
+        "More traditionally"
       ],
       "answer": 1
     },
     {
-      "question": "What do business leaders believe is necessary to address the challenges posed by AI?",
+      "question": "What must retailers do in response to changing consumer behavior?",
       "options": [
-        "Increased automation",
-        "Proactive measures for equitable access",
-        "Less regulation on AI technology"
+        "Ignore the changes",
+        "Adapt their strategies",
+        "Increase prices"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-      "ai_suggestion": "This week, business leaders voiced their worries regarding the effects of artificial intelligence on human beings, particularly within minority groups."
+      "original": "AI is changing how shoppers find gifts this holiday season.",
+      "ai_suggestion": "Artificial intelligence is altering the methods shoppers use to locate gifts during the holiday period."
     },
     {
-      "original": "The AI boom could be leaving Black Americans behind.",
-      "ai_suggestion": "The surge in artificial intelligence may be neglecting the needs of Black Americans."
+      "original": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+      "ai_suggestion": "The rise of artificial intelligence in shopping is transforming consumer interactions with retailers and their offerings."
     }
   ]
 }
