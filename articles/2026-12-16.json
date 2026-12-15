@@ -1,0 +1,75 @@
+{
+  "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+  "date": "2026-12-16",
+  "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+  "isWeeklyReview": false,
+  "summary": "Perimeter Compute has successfully secured $41 million in seed funding to enhance its operations. This innovative startup focuses on transforming existing office buildings, hotels, and warehouses into mini data centers. By leveraging underutilized spaces, the company aims to optimize data management and storage solutions in urban environments. This initiative highlights the growing intersection of real estate and technology, particularly in the realm of artificial intelligence. As demand for data processing continues to rise, such developments are becoming increasingly crucial.",
+  "vocab": [
+    {
+      "word": "transform",
+      "meaning": "변형하다"
+    },
+    {
+      "word": "optimize",
+      "meaning": "최적화하다"
+    },
+    {
+      "word": "initiative",
+      "meaning": "주도권"
+    },
+    {
+      "word": "intersection",
+      "meaning": "교차점"
+    },
+    {
+      "word": "underutilized",
+      "meaning": "저활용된"
+    }
+  ],
+  "shadowing": [
+    "Perimeter Compute has successfully secured $41 million in seed funding.",
+    "This innovative startup focuses on transforming existing office buildings.",
+    "By leveraging underutilized spaces, the company aims to optimize data management.",
+    "This initiative highlights the growing intersection of real estate and technology.",
+    "As demand for data processing continues to rise, developments are becoming crucial."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the purpose of Perimeter Compute's funding?",
+      "options": [
+        "To expand its operations",
+        "To hire more employees",
+        "To invest in marketing"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What types of buildings does Perimeter Compute target?",
+      "options": [
+        "Residential homes",
+        "Office buildings, hotels, and warehouses",
+        "Retail stores"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is a key benefit of the company's approach?",
+      "options": [
+        "Creating new buildings",
+        "Transforming underutilized spaces into data centers",
+        "Reducing the need for technology"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Perimeter Compute announced $41 million in seed funding to expand.",
+      "ai_suggestion": "Perimeter Compute revealed that it has raised $41 million in seed funding to grow."
+    },
+    {
+      "original": "The company essentially turns offices, hotels and warehouses into mini data centers.",
+      "ai_suggestion": "The company primarily converts offices, hotels, and warehouses into small data centers."
+    }
+  ]
+}
