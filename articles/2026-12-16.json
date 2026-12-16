@@ -1,75 +1,75 @@
 {
-  "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+  "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
   "date": "2026-12-16",
-  "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+  "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
   "isWeeklyReview": false,
-  "summary": "Perimeter Compute has successfully secured $41 million in seed funding to enhance its operations. This innovative startup focuses on transforming existing office buildings, hotels, and warehouses into mini data centers. By leveraging underutilized spaces, the company aims to optimize data management and storage solutions in urban environments. This initiative highlights the growing intersection of real estate and technology, particularly in the realm of artificial intelligence. As demand for data processing continues to rise, such developments are becoming increasingly crucial.",
+  "summary": "General Motors has appointed Sterling Anderson as the new president, succeeding Mark Reuss, who will transition to the role of vice chair. This leadership change is set to take effect on January 11. The decision comes amid ongoing speculation regarding CEO Mary Barra's succession plans. The move is seen as a strategic shift within the company as it navigates the evolving automotive landscape. Anderson's promotion reflects GM's commitment to innovation and adaptability in a competitive market.",
   "vocab": [
     {
-      "word": "transform",
-      "meaning": "변형하다"
+      "word": "appoint",
+      "meaning": "임명하다"
     },
     {
-      "word": "optimize",
-      "meaning": "최적화하다"
+      "word": "transition",
+      "meaning": "전환하다"
     },
     {
-      "word": "initiative",
-      "meaning": "주도권"
+      "word": "speculation",
+      "meaning": "추측"
     },
     {
-      "word": "intersection",
-      "meaning": "교차점"
+      "word": "commitment",
+      "meaning": "약속"
     },
     {
-      "word": "underutilized",
-      "meaning": "저활용된"
+      "word": "navigate",
+      "meaning": "항해하다"
     }
   ],
   "shadowing": [
-    "Perimeter Compute has successfully secured $41 million in seed funding.",
-    "This innovative startup focuses on transforming existing office buildings.",
-    "By leveraging underutilized spaces, the company aims to optimize data management.",
-    "This initiative highlights the growing intersection of real estate and technology.",
-    "As demand for data processing continues to rise, developments are becoming crucial."
+    "General Motors has appointed Sterling Anderson as the new president.",
+    "Mark Reuss will transition to the role of vice chair.",
+    "This leadership change is set to take effect on January 11.",
+    "The decision comes amid ongoing speculation regarding CEO Mary Barra's succession plans.",
+    "Anderson's promotion reflects GM's commitment to innovation and adaptability."
   ],
   "quizzes": [
     {
-      "question": "What is the purpose of Perimeter Compute's funding?",
+      "question": "Who has been appointed as the new president of General Motors?",
       "options": [
-        "To expand its operations",
-        "To hire more employees",
-        "To invest in marketing"
-      ],
-      "answer": 0
-    },
-    {
-      "question": "What types of buildings does Perimeter Compute target?",
-      "options": [
-        "Residential homes",
-        "Office buildings, hotels, and warehouses",
-        "Retail stores"
+        "Mark Reuss",
+        "Sterling Anderson",
+        "Mary Barra"
       ],
       "answer": 1
     },
     {
-      "question": "What is a key benefit of the company's approach?",
+      "question": "What position will Mark Reuss take after his transition?",
       "options": [
-        "Creating new buildings",
-        "Transforming underutilized spaces into data centers",
-        "Reducing the need for technology"
+        "CEO",
+        "Vice Chair",
+        "Product Chief"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "When will the leadership changes take effect?",
+      "options": [
+        "January 1",
+        "January 11",
+        "December 15"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Perimeter Compute announced $41 million in seed funding to expand.",
-      "ai_suggestion": "Perimeter Compute revealed that it has raised $41 million in seed funding to grow."
+      "original": "General Motors has appointed Sterling Anderson as the new president.",
+      "ai_suggestion": "Sterling Anderson has been named the new president of General Motors."
     },
     {
-      "original": "The company essentially turns offices, hotels and warehouses into mini data centers.",
-      "ai_suggestion": "The company primarily converts offices, hotels, and warehouses into small data centers."
+      "original": "This leadership change is set to take effect on January 11.",
+      "ai_suggestion": "The change in leadership will be implemented on January 11."
     }
   ]
 }
