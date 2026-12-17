@@ -1,75 +1,75 @@
 {
-  "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-  "date": "2026-12-16",
-  "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+  "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+  "date": "2026-12-17",
+  "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
   "isWeeklyReview": false,
-  "summary": "General Motors has appointed Sterling Anderson as the new president, succeeding Mark Reuss, who will transition to the role of vice chair. This leadership change is set to take effect on January 11. The decision comes amid ongoing speculation regarding CEO Mary Barra's succession plans. The move is seen as a strategic shift within the company as it navigates the evolving automotive landscape. Anderson's promotion reflects GM's commitment to innovation and adaptability in a competitive market.",
+  "summary": "In November, wholesale prices experienced a slight decline of 0.1%, indicating a modest easing in wholesale inflation. This reduction may offer some relief to consumers who have been facing rising costs. However, the core inflation rate, which excludes food and energy prices, increased by 0.4%, suggesting that underlying inflationary pressures persist despite the overall decrease. This situation highlights the complexity of inflation dynamics and the challenges faced by policymakers in managing economic stability.",
   "vocab": [
     {
-      "word": "appoint",
-      "meaning": "임명하다"
+      "word": "wholesale",
+      "meaning": "도매의"
     },
     {
-      "word": "transition",
-      "meaning": "전환하다"
+      "word": "inflation",
+      "meaning": "인플레이션"
     },
     {
-      "word": "speculation",
-      "meaning": "추측"
+      "word": "eased",
+      "meaning": "완화되다"
     },
     {
-      "word": "commitment",
-      "meaning": "약속"
+      "word": "underlying",
+      "meaning": "근본적인"
     },
     {
-      "word": "navigate",
-      "meaning": "항해하다"
+      "word": "pressures",
+      "meaning": "압력"
     }
   ],
   "shadowing": [
-    "General Motors has appointed Sterling Anderson as the new president.",
-    "Mark Reuss will transition to the role of vice chair.",
-    "This leadership change is set to take effect on January 11.",
-    "The decision comes amid ongoing speculation regarding CEO Mary Barra's succession plans.",
-    "Anderson's promotion reflects GM's commitment to innovation and adaptability."
+    "Wholesale prices fell by 0.1% in November.",
+    "Core inflation, excluding food and energy, rose by 0.4%.",
+    "This slight decline may provide relief for consumers.",
+    "Underlying inflationary pressures remain a concern.",
+    "Policymakers face challenges in managing economic stability."
   ],
   "quizzes": [
     {
-      "question": "Who has been appointed as the new president of General Motors?",
+      "question": "What was the percentage decline in wholesale prices in November?",
       "options": [
-        "Mark Reuss",
-        "Sterling Anderson",
-        "Mary Barra"
+        "0.1%",
+        "0.4%",
+        "1.0%"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What does the core inflation rate exclude?",
+      "options": [
+        "Housing",
+        "Food and Energy",
+        "Transportation"
       ],
       "answer": 1
     },
     {
-      "question": "What position will Mark Reuss take after his transition?",
+      "question": "What is the implication of the core inflation increase?",
       "options": [
-        "CEO",
-        "Vice Chair",
-        "Product Chief"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "When will the leadership changes take effect?",
-      "options": [
-        "January 1",
-        "January 11",
-        "December 15"
+        "Inflation is decreasing",
+        "Underlying pressures persist",
+        "Consumers are benefiting"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "General Motors has appointed Sterling Anderson as the new president.",
-      "ai_suggestion": "Sterling Anderson has been named the new president of General Motors."
+      "original": "Wholesale inflation eased slightly in November.",
+      "ai_suggestion": "In November, there was a slight reduction in wholesale inflation."
     },
     {
-      "original": "This leadership change is set to take effect on January 11.",
-      "ai_suggestion": "The change in leadership will be implemented on January 11."
+      "original": "Underlying pressures remained despite the relief for consumers.",
+      "ai_suggestion": "Even with some relief for consumers, the underlying pressures continued to exist."
     }
   ]
 }
