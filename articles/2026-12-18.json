@@ -1,0 +1,75 @@
+{
+  "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+  "date": "2026-12-18",
+  "link": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+  "isWeeklyReview": false,
+  "summary": "A recent CNBC survey reveals that former President Trump's approach to artificial intelligence is viewed unfavorably by a significant portion of voters. This sentiment is echoed by many Americans, including regular AI users, who express concerns about the implications of this technology for their future. The anxiety surrounding AI is intertwined with broader economic worries, particularly those related to inflation, highlighting the complex relationship between technological advancement and economic stability.",
+  "vocab": [
+    {
+      "word": "anxieties",
+      "meaning": "불안"
+    },
+    {
+      "word": "implications",
+      "meaning": "함의"
+    },
+    {
+      "word": "unfavorably",
+      "meaning": "부정적으로"
+    },
+    {
+      "word": "intertwined",
+      "meaning": "얽힌"
+    },
+    {
+      "word": "advancement",
+      "meaning": "진보"
+    }
+  ],
+  "shadowing": [
+    "Trump's handling of AI has received low marks.",
+    "Voters are concerned about the future of AI technology.",
+    "Economic anxieties are partly tied to inflation.",
+    "Regular AI users express worries about its implications.",
+    "The survey reflects broader sentiments among Americans."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the main concern expressed by Americans regarding AI?",
+      "options": [
+        "It will lead to job creation.",
+        "It poses risks for their future.",
+        "It will decrease inflation."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How do voters view Trump's handling of AI according to the survey?",
+      "options": [
+        "Favorably",
+        "Unfavorably",
+        "Indifferently"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What economic issue is linked to the concerns about AI?",
+      "options": [
+        "Unemployment",
+        "Inflation",
+        "Taxation"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Trump's handling of AI gets low marks from most voters.",
+      "ai_suggestion": "Most voters rate Trump's management of AI poorly."
+    },
+    {
+      "original": "Even Americans who use AI regularly are worried about what the tech means for their futures.",
+      "ai_suggestion": "Americans who frequently use AI still have concerns about its future implications."
+    }
+  ]
+}
