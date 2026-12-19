@@ -1,75 +1,75 @@
 {
-  "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-  "date": "2026-12-18",
-  "link": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+  "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+  "date": "2026-12-19",
+  "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
   "isWeeklyReview": false,
-  "summary": "A recent CNBC survey reveals that former President Trump's approach to artificial intelligence is viewed unfavorably by a significant portion of voters. This sentiment is echoed by many Americans, including regular AI users, who express concerns about the implications of this technology for their future. The anxiety surrounding AI is intertwined with broader economic worries, particularly those related to inflation, highlighting the complex relationship between technological advancement and economic stability.",
+  "summary": "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix in the United States. This marks a significant shift in how major sporting events are distributed, as streaming platforms continue to gain prominence in the media landscape. The acquisition of these media rights by Netflix underscores the growing trend of sports content moving away from traditional broadcasting methods towards digital platforms.",
   "vocab": [
     {
-      "word": "anxieties",
-      "meaning": "불안"
+      "word": "acquisition",
+      "meaning": "획득"
     },
     {
-      "word": "implications",
-      "meaning": "함의"
+      "word": "broadcast",
+      "meaning": "방송하다"
     },
     {
-      "word": "unfavorably",
-      "meaning": "부정적으로"
+      "word": "prominence",
+      "meaning": "중요성"
     },
     {
-      "word": "intertwined",
-      "meaning": "얽힌"
+      "word": "significant",
+      "meaning": "중요한"
     },
     {
-      "word": "advancement",
-      "meaning": "진보"
+      "word": "trend",
+      "meaning": "경향"
     }
   ],
   "shadowing": [
-    "Trump's handling of AI has received low marks.",
-    "Voters are concerned about the future of AI technology.",
-    "Economic anxieties are partly tied to inflation.",
-    "Regular AI users express worries about its implications.",
-    "The survey reflects broader sentiments among Americans."
+    "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix.",
+    "This marks a significant shift in how major sporting events are distributed.",
+    "Streaming platforms continue to gain prominence in the media landscape.",
+    "The acquisition of these media rights by Netflix underscores a growing trend.",
+    "Sports content is moving away from traditional broadcasting methods."
   ],
   "quizzes": [
     {
-      "question": "What is the main concern expressed by Americans regarding AI?",
+      "question": "Which platform will air the 2030 and 2034 men's World Cups in the U.S.?",
       "options": [
-        "It will lead to job creation.",
-        "It poses risks for their future.",
-        "It will decrease inflation."
+        "ESPN",
+        "Netflix",
+        "Hulu"
       ],
       "answer": 1
     },
     {
-      "question": "How do voters view Trump's handling of AI according to the survey?",
+      "question": "What does the acquisition of media rights by Netflix signify?",
       "options": [
-        "Favorably",
-        "Unfavorably",
-        "Indifferently"
+        "A decline in sports viewership",
+        "A shift towards digital platforms",
+        "A return to traditional broadcasting"
       ],
       "answer": 1
     },
     {
-      "question": "What economic issue is linked to the concerns about AI?",
+      "question": "When was the announcement made regarding the World Cups?",
       "options": [
-        "Unemployment",
-        "Inflation",
-        "Taxation"
+        "December 17, 2026",
+        "January 1, 2027",
+        "November 15, 2026"
       ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Trump's handling of AI gets low marks from most voters.",
-      "ai_suggestion": "Most voters rate Trump's management of AI poorly."
+      "original": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
+      "ai_suggestion": "Netflix has announced its acquisition of the media rights for the men's World Cups in the U.S. for 2030 and 2034."
     },
     {
-      "original": "Even Americans who use AI regularly are worried about what the tech means for their futures.",
-      "ai_suggestion": "Americans who frequently use AI still have concerns about its future implications."
+      "original": "This marks a significant shift in how major sporting events are distributed.",
+      "ai_suggestion": "This represents a major change in the distribution of significant sporting events."
     }
   ]
 }

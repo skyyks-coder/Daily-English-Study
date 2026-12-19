@@ -1,0 +1,75 @@
+{
+  "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+  "date": "2026-12-19",
+  "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+  "isWeeklyReview": false,
+  "summary": "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix in the United States. This marks a significant shift in how major sporting events are distributed, as streaming platforms continue to gain prominence in the media landscape. The acquisition of these media rights by Netflix underscores the growing trend of sports content moving away from traditional broadcasting methods towards digital platforms.",
+  "vocab": [
+    {
+      "word": "acquisition",
+      "meaning": "획득"
+    },
+    {
+      "word": "broadcast",
+      "meaning": "방송하다"
+    },
+    {
+      "word": "prominence",
+      "meaning": "중요성"
+    },
+    {
+      "word": "significant",
+      "meaning": "중요한"
+    },
+    {
+      "word": "trend",
+      "meaning": "경향"
+    }
+  ],
+  "shadowing": [
+    "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix.",
+    "This marks a significant shift in how major sporting events are distributed.",
+    "Streaming platforms continue to gain prominence in the media landscape.",
+    "The acquisition of these media rights by Netflix underscores a growing trend.",
+    "Sports content is moving away from traditional broadcasting methods."
+  ],
+  "quizzes": [
+    {
+      "question": "Which platform will air the 2030 and 2034 men's World Cups in the U.S.?",
+      "options": [
+        "ESPN",
+        "Netflix",
+        "Hulu"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does the acquisition of media rights by Netflix signify?",
+      "options": [
+        "A decline in sports viewership",
+        "A shift towards digital platforms",
+        "A return to traditional broadcasting"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "When was the announcement made regarding the World Cups?",
+      "options": [
+        "December 17, 2026",
+        "January 1, 2027",
+        "November 15, 2026"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
+      "ai_suggestion": "Netflix has announced its acquisition of the media rights for the men's World Cups in the U.S. for 2030 and 2034."
+    },
+    {
+      "original": "This marks a significant shift in how major sporting events are distributed.",
+      "ai_suggestion": "This represents a major change in the distribution of significant sporting events."
+    }
+  ]
+}
