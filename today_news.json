@@ -1,75 +1,75 @@
 {
-  "title": "Weekly English Review",
-  "date": "2026-12-20",
-  "link": "",
-  "isWeeklyReview": true,
-  "summary": "The recent articles highlight significant developments across various sectors, including retail, automotive, economics, politics, and sports. The integration of AI in shopping is transforming consumer behavior, while leadership changes at General Motors reflect strategic shifts amid succession speculation. Economic indicators show a slight easing in wholesale prices, yet core inflation remains a concern for policymakers. Additionally, public sentiment regarding AI and its implications is intertwined with broader economic anxieties. Finally, the announcement of FIFA's partnership with Netflix for future World Cups signifies a notable shift in media distribution for major sporting events.",
+  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+  "date": "2026-12-21",
+  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+  "isWeeklyReview": false,
+  "summary": "Small businesses are increasingly turning to prediction markets as a strategy to mitigate operational risks. This innovative approach allows them to hedge against potential losses, although challenges such as low liquidity and wide spreads can hinder their effectiveness. As these businesses navigate the complexities of risk management, the potential benefits of utilizing prediction markets may outweigh the associated drawbacks, offering a unique avenue for financial stability.",
   "vocab": [
     {
-      "word": "integration",
-      "meaning": "통합"
+      "word": "hedge",
+      "meaning": "위험을 줄이다"
     },
     {
-      "word": "transforming",
-      "meaning": "변화시키는"
+      "word": "liquidity",
+      "meaning": "유동성"
     },
     {
-      "word": "speculation",
-      "meaning": "추측"
+      "word": "spreads",
+      "meaning": "차이, 격차"
     },
     {
-      "word": "prominence",
-      "meaning": "중요성"
+      "word": "basis risk",
+      "meaning": "기초 위험"
     },
     {
-      "word": "acquisition",
-      "meaning": "획득"
+      "word": "operating risks",
+      "meaning": "운영 위험"
     }
   ],
   "shadowing": [
-    "The integration of artificial intelligence into shopping experiences is significant.",
-    "General Motors has appointed Sterling Anderson as the new president.",
-    "Wholesale prices fell by 0.1% in November.",
-    "Trump's handling of AI has received low marks.",
-    "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix."
+    "Small businesses are increasingly using prediction markets.",
+    "This innovative approach allows them to hedge against potential losses.",
+    "Challenges such as low liquidity can hinder their effectiveness.",
+    "The potential benefits of utilizing prediction markets may outweigh the drawbacks.",
+    "This offers a unique avenue for financial stability."
   ],
   "quizzes": [
     {
-      "question": "What is changing the way shoppers find gifts this holiday season?",
+      "question": "What is the primary purpose of small businesses using prediction markets?",
       "options": [
-        "Increased advertising",
-        "Artificial intelligence",
-        "Social media trends"
+        "To increase their profits",
+        "To hedge against operational risks",
+        "To attract more customers"
       ],
       "answer": 1
     },
     {
-      "question": "Who has been appointed as the new president of General Motors?",
+      "question": "What is one challenge mentioned that affects prediction markets?",
       "options": [
-        "Mark Reuss",
-        "Sterling Anderson",
-        "Mary Barra"
+        "High competition",
+        "Low liquidity",
+        "Limited technology"
       ],
       "answer": 1
     },
     {
-      "question": "Which platform will air the 2030 and 2034 men's World Cups in the U.S.?",
+      "question": "What can potentially limit the upsides of using prediction markets?",
       "options": [
-        "ESPN",
-        "Netflix",
-        "Hulu"
+        "High costs",
+        "Wide spreads and basis risk",
+        "Lack of interest"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "AI is changing how shoppers find gifts this holiday season.",
-      "ai_suggestion": "Artificial intelligence is altering the methods shoppers use to locate gifts during the holiday period."
+      "original": "Small businesses are increasingly using prediction markets to hedge operating risks.",
+      "ai_suggestion": "An increasing number of small businesses are adopting prediction markets as a means to mitigate operational risks."
     },
     {
-      "original": "FIFA has officially announced that the men's World Cups for 2030 and 2034 will be broadcast on Netflix.",
-      "ai_suggestion": "FIFA has confirmed that the men's World Cups for 2030 and 2034 will air on Netflix in the United States."
+      "original": "Low liquidity, wide spreads and basis risk can limit the upsides.",
+      "ai_suggestion": "The potential advantages may be restricted by factors such as low liquidity, broad spreads, and basis risk."
     }
   ]
 }
