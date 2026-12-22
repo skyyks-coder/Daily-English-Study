@@ -1,75 +1,75 @@
 {
-  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-  "date": "2026-12-21",
-  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+  "title": "SpaceX aborts Starship test flight due to fuel leak",
+  "date": "2026-12-22",
+  "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
   "isWeeklyReview": false,
-  "summary": "Small businesses are increasingly turning to prediction markets as a strategy to mitigate operational risks. This innovative approach allows them to hedge against potential losses, although challenges such as low liquidity and wide spreads can hinder their effectiveness. As these businesses navigate the complexities of risk management, the potential benefits of utilizing prediction markets may outweigh the associated drawbacks, offering a unique avenue for financial stability.",
+  "summary": "SpaceX has decided to abort its Starship test flight due to a detected leak in the rocket's ground-side propellant system. This decision was communicated by a representative from the company, highlighting the importance of safety in aerospace operations. The incident underscores the challenges faced during the testing phases of advanced rocket technology. Despite the setback, SpaceX remains committed to its ambitious goals in space exploration. The company continues to innovate and address technical issues as they arise.",
   "vocab": [
     {
-      "word": "hedge",
-      "meaning": "위험을 줄이다"
+      "word": "abort",
+      "meaning": "중단하다"
     },
     {
-      "word": "liquidity",
-      "meaning": "유동성"
+      "word": "leak",
+      "meaning": "누수"
     },
     {
-      "word": "spreads",
-      "meaning": "차이, 격차"
+      "word": "propellant",
+      "meaning": "추진제"
     },
     {
-      "word": "basis risk",
-      "meaning": "기초 위험"
+      "word": "representative",
+      "meaning": "대표자"
     },
     {
-      "word": "operating risks",
-      "meaning": "운영 위험"
+      "word": "safety",
+      "meaning": "안전"
     }
   ],
   "shadowing": [
-    "Small businesses are increasingly using prediction markets.",
-    "This innovative approach allows them to hedge against potential losses.",
-    "Challenges such as low liquidity can hinder their effectiveness.",
-    "The potential benefits of utilizing prediction markets may outweigh the drawbacks.",
-    "This offers a unique avenue for financial stability."
+    "SpaceX aborted the launch attempt.",
+    "A leak was found in the rocket's propellant system.",
+    "The company representative provided the information.",
+    "Safety is a top priority in aerospace operations.",
+    "Testing phases often present significant challenges."
   ],
   "quizzes": [
     {
-      "question": "What is the primary purpose of small businesses using prediction markets?",
+      "question": "What caused SpaceX to abort the Starship test flight?",
       "options": [
-        "To increase their profits",
-        "To hedge against operational risks",
-        "To attract more customers"
+        "A technical malfunction",
+        "A fuel leak",
+        "Weather conditions"
       ],
       "answer": 1
     },
     {
-      "question": "What is one challenge mentioned that affects prediction markets?",
+      "question": "Who communicated the decision to abort the launch?",
       "options": [
-        "High competition",
-        "Low liquidity",
-        "Limited technology"
+        "An engineer",
+        "A company representative",
+        "Elon Musk"
       ],
       "answer": 1
     },
     {
-      "question": "What can potentially limit the upsides of using prediction markets?",
+      "question": "What is emphasized as a priority in aerospace operations?",
       "options": [
-        "High costs",
-        "Wide spreads and basis risk",
-        "Lack of interest"
+        "Innovation",
+        "Safety",
+        "Cost efficiency"
       ],
       "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Small businesses are increasingly using prediction markets to hedge operating risks.",
-      "ai_suggestion": "An increasing number of small businesses are adopting prediction markets as a means to mitigate operational risks."
+      "original": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system.",
+      "ai_suggestion": "The launch attempt by SpaceX was halted due to the discovery of a leak in the rocket's ground-side propellant system."
     },
     {
-      "original": "Low liquidity, wide spreads and basis risk can limit the upsides.",
-      "ai_suggestion": "The potential advantages may be restricted by factors such as low liquidity, broad spreads, and basis risk."
+      "original": "This decision was communicated by a representative from the company.",
+      "ai_suggestion": "A representative of the company conveyed this decision."
     }
   ]
 }

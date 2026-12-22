@@ -1,0 +1,75 @@
+{
+  "title": "SpaceX aborts Starship test flight due to fuel leak",
+  "date": "2026-12-22",
+  "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+  "isWeeklyReview": false,
+  "summary": "SpaceX has decided to abort its Starship test flight due to a detected leak in the rocket's ground-side propellant system. This decision was communicated by a representative from the company, highlighting the importance of safety in aerospace operations. The incident underscores the challenges faced during the testing phases of advanced rocket technology. Despite the setback, SpaceX remains committed to its ambitious goals in space exploration. The company continues to innovate and address technical issues as they arise.",
+  "vocab": [
+    {
+      "word": "abort",
+      "meaning": "중단하다"
+    },
+    {
+      "word": "leak",
+      "meaning": "누수"
+    },
+    {
+      "word": "propellant",
+      "meaning": "추진제"
+    },
+    {
+      "word": "representative",
+      "meaning": "대표자"
+    },
+    {
+      "word": "safety",
+      "meaning": "안전"
+    }
+  ],
+  "shadowing": [
+    "SpaceX aborted the launch attempt.",
+    "A leak was found in the rocket's propellant system.",
+    "The company representative provided the information.",
+    "Safety is a top priority in aerospace operations.",
+    "Testing phases often present significant challenges."
+  ],
+  "quizzes": [
+    {
+      "question": "What caused SpaceX to abort the Starship test flight?",
+      "options": [
+        "A technical malfunction",
+        "A fuel leak",
+        "Weather conditions"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Who communicated the decision to abort the launch?",
+      "options": [
+        "An engineer",
+        "A company representative",
+        "Elon Musk"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is emphasized as a priority in aerospace operations?",
+      "options": [
+        "Innovation",
+        "Safety",
+        "Cost efficiency"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system.",
+      "ai_suggestion": "The launch attempt by SpaceX was halted due to the discovery of a leak in the rocket's ground-side propellant system."
+    },
+    {
+      "original": "This decision was communicated by a representative from the company.",
+      "ai_suggestion": "A representative of the company conveyed this decision."
+    }
+  ]
+}
