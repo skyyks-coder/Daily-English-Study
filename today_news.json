@@ -1,75 +1,75 @@
 {
-  "title": "SpaceX aborts Starship test flight due to fuel leak",
-  "date": "2026-12-22",
-  "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+  "date": "2026-12-23",
+  "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
   "isWeeklyReview": false,
-  "summary": "SpaceX has decided to abort its Starship test flight due to a detected leak in the rocket's ground-side propellant system. This decision was communicated by a representative from the company, highlighting the importance of safety in aerospace operations. The incident underscores the challenges faced during the testing phases of advanced rocket technology. Despite the setback, SpaceX remains committed to its ambitious goals in space exploration. The company continues to innovate and address technical issues as they arise.",
+  "summary": "OpenAI has introduced a new model named GPT-Ada, which has proven to be transformative within the organization. This model is now accessible to select companies through the Voyager program. The initiative aims to enhance the capabilities of businesses by providing advanced AI tools tailored for specific research and development needs. As a result, OpenAI continues to push the boundaries of artificial intelligence applications in various sectors. The launch signifies a strategic move to collaborate with industry leaders and foster innovation.",
   "vocab": [
     {
-      "word": "abort",
-      "meaning": "중단하다"
+      "word": "transformative",
+      "meaning": "변화를 가져오는"
     },
     {
-      "word": "leak",
-      "meaning": "누수"
+      "word": "accessible",
+      "meaning": "접근 가능한"
     },
     {
-      "word": "propellant",
-      "meaning": "추진제"
+      "word": "initiative",
+      "meaning": "주도권"
     },
     {
-      "word": "representative",
-      "meaning": "대표자"
+      "word": "collaborate",
+      "meaning": "협력하다"
     },
     {
-      "word": "safety",
-      "meaning": "안전"
+      "word": "innovation",
+      "meaning": "혁신"
     }
   ],
   "shadowing": [
-    "SpaceX aborted the launch attempt.",
-    "A leak was found in the rocket's propellant system.",
-    "The company representative provided the information.",
-    "Safety is a top priority in aerospace operations.",
-    "Testing phases often present significant challenges."
+    "OpenAI has introduced a new model named GPT-Ada.",
+    "This model has proven to be transformative within the organization.",
+    "The initiative aims to enhance the capabilities of businesses.",
+    "The launch signifies a strategic move to collaborate with industry leaders.",
+    "OpenAI continues to push the boundaries of artificial intelligence applications."
   ],
   "quizzes": [
     {
-      "question": "What caused SpaceX to abort the Starship test flight?",
+      "question": "What is the name of the new model introduced by OpenAI?",
       "options": [
-        "A technical malfunction",
-        "A fuel leak",
-        "Weather conditions"
+        "GPT-Ada",
+        "Voyager",
+        "AI-Model"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "Who communicated the decision to abort the launch?",
+      "question": "What does the Voyager program provide access to?",
       "options": [
-        "An engineer",
-        "A company representative",
-        "Elon Musk"
+        "Advanced AI tools",
+        "Basic software",
+        "Data storage"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "What is emphasized as a priority in aerospace operations?",
+      "question": "What is one goal of the Voyager initiative?",
       "options": [
-        "Innovation",
-        "Safety",
-        "Cost efficiency"
+        "To promote collaboration",
+        "To reduce costs",
+        "To limit access"
       ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "rephraseTarget": [
     {
-      "original": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system.",
-      "ai_suggestion": "The launch attempt by SpaceX was halted due to the discovery of a leak in the rocket's ground-side propellant system."
+      "original": "OpenAI is making a new model called GPT-Ada available through Voyager.",
+      "ai_suggestion": "OpenAI is providing access to a new model named GPT-Ada via the Voyager program."
     },
     {
-      "original": "This decision was communicated by a representative from the company.",
-      "ai_suggestion": "A representative of the company conveyed this decision."
+      "original": "The model has been transformative internally.",
+      "ai_suggestion": "Internally, the model has had a transformative impact."
     }
   ]
 }

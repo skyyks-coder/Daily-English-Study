@@ -1,0 +1,75 @@
+{
+  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+  "date": "2026-12-23",
+  "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+  "isWeeklyReview": false,
+  "summary": "OpenAI has introduced a new model named GPT-Ada, which has proven to be transformative within the organization. This model is now accessible to select companies through the Voyager program. The initiative aims to enhance the capabilities of businesses by providing advanced AI tools tailored for specific research and development needs. As a result, OpenAI continues to push the boundaries of artificial intelligence applications in various sectors. The launch signifies a strategic move to collaborate with industry leaders and foster innovation.",
+  "vocab": [
+    {
+      "word": "transformative",
+      "meaning": "변화를 가져오는"
+    },
+    {
+      "word": "accessible",
+      "meaning": "접근 가능한"
+    },
+    {
+      "word": "initiative",
+      "meaning": "주도권"
+    },
+    {
+      "word": "collaborate",
+      "meaning": "협력하다"
+    },
+    {
+      "word": "innovation",
+      "meaning": "혁신"
+    }
+  ],
+  "shadowing": [
+    "OpenAI has introduced a new model named GPT-Ada.",
+    "This model has proven to be transformative within the organization.",
+    "The initiative aims to enhance the capabilities of businesses.",
+    "The launch signifies a strategic move to collaborate with industry leaders.",
+    "OpenAI continues to push the boundaries of artificial intelligence applications."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the name of the new model introduced by OpenAI?",
+      "options": [
+        "GPT-Ada",
+        "Voyager",
+        "AI-Model"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What does the Voyager program provide access to?",
+      "options": [
+        "Advanced AI tools",
+        "Basic software",
+        "Data storage"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is one goal of the Voyager initiative?",
+      "options": [
+        "To promote collaboration",
+        "To reduce costs",
+        "To limit access"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "OpenAI is making a new model called GPT-Ada available through Voyager.",
+      "ai_suggestion": "OpenAI is providing access to a new model named GPT-Ada via the Voyager program."
+    },
+    {
+      "original": "The model has been transformative internally.",
+      "ai_suggestion": "Internally, the model has had a transformative impact."
+    }
+  ]
+}
