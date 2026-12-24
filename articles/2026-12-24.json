@@ -1,0 +1,75 @@
+{
+  "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+  "date": "2026-12-24",
+  "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+  "isWeeklyReview": false,
+  "summary": "On December 23, 2026, President Trump signed a significant farm bill into law, marking the first such legislation since 2018. This bill aims to strengthen the agricultural safety net while also delaying cuts to the Supplemental Nutrition Assistance Program (SNAP). Key beneficiaries of this legislation include ethanol producers, U.S. beef farmers, and recipients of food assistance, highlighting the bill's broad impact on the agricultural sector and food security.",
+  "vocab": [
+    {
+      "word": "legislation",
+      "meaning": "법률 제정"
+    },
+    {
+      "word": "beneficiary",
+      "meaning": "수혜자"
+    },
+    {
+      "word": "agricultural",
+      "meaning": "농업의"
+    },
+    {
+      "word": "supplemental",
+      "meaning": "추가의"
+    },
+    {
+      "word": "security",
+      "meaning": "안전"
+    }
+  ],
+  "shadowing": [
+    "President Trump signed a significant farm bill into law.",
+    "This bill aims to strengthen the agricultural safety net.",
+    "Key beneficiaries of this legislation include ethanol producers.",
+    "The bill also delays cuts to the Supplemental Nutrition Assistance Program.",
+    "This legislation highlights the bill's broad impact on food security."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the main purpose of the farm bill signed by Trump?",
+      "options": [
+        "To strengthen the agricultural safety net.",
+        "To reduce funding for food assistance.",
+        "To promote international trade."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which group is NOT mentioned as a beneficiary of the farm bill?",
+      "options": [
+        "U.S. beef producers.",
+        "Ethanol producers.",
+        "Dairy farmers."
+      ],
+      "answer": 2
+    },
+    {
+      "question": "When was the farm bill signed into law?",
+      "options": [
+        "December 23, 2026.",
+        "January 1, 2027.",
+        "December 23, 2025."
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "This bill aims to strengthen the agricultural safety net.",
+      "ai_suggestion": "The objective of this legislation is to enhance the safety net for agriculture."
+    },
+    {
+      "original": "Key beneficiaries of this legislation include ethanol producers.",
+      "ai_suggestion": "Ethanol producers are among the primary beneficiaries of this law."
+    }
+  ]
+}

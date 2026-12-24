@@ -1,75 +1,75 @@
 {
-  "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-  "date": "2026-12-23",
-  "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+  "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+  "date": "2026-12-24",
+  "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
   "isWeeklyReview": false,
-  "summary": "OpenAI has introduced a new model named GPT-Ada, which has proven to be transformative within the organization. This model is now accessible to select companies through the Voyager program. The initiative aims to enhance the capabilities of businesses by providing advanced AI tools tailored for specific research and development needs. As a result, OpenAI continues to push the boundaries of artificial intelligence applications in various sectors. The launch signifies a strategic move to collaborate with industry leaders and foster innovation.",
+  "summary": "On December 23, 2026, President Trump signed a significant farm bill into law, marking the first such legislation since 2018. This bill aims to strengthen the agricultural safety net while also delaying cuts to the Supplemental Nutrition Assistance Program (SNAP). Key beneficiaries of this legislation include ethanol producers, U.S. beef farmers, and recipients of food assistance, highlighting the bill's broad impact on the agricultural sector and food security.",
   "vocab": [
     {
-      "word": "transformative",
-      "meaning": "변화를 가져오는"
+      "word": "legislation",
+      "meaning": "법률 제정"
     },
     {
-      "word": "accessible",
-      "meaning": "접근 가능한"
+      "word": "beneficiary",
+      "meaning": "수혜자"
     },
     {
-      "word": "initiative",
-      "meaning": "주도권"
+      "word": "agricultural",
+      "meaning": "농업의"
     },
     {
-      "word": "collaborate",
-      "meaning": "협력하다"
+      "word": "supplemental",
+      "meaning": "추가의"
     },
     {
-      "word": "innovation",
-      "meaning": "혁신"
+      "word": "security",
+      "meaning": "안전"
     }
   ],
   "shadowing": [
-    "OpenAI has introduced a new model named GPT-Ada.",
-    "This model has proven to be transformative within the organization.",
-    "The initiative aims to enhance the capabilities of businesses.",
-    "The launch signifies a strategic move to collaborate with industry leaders.",
-    "OpenAI continues to push the boundaries of artificial intelligence applications."
+    "President Trump signed a significant farm bill into law.",
+    "This bill aims to strengthen the agricultural safety net.",
+    "Key beneficiaries of this legislation include ethanol producers.",
+    "The bill also delays cuts to the Supplemental Nutrition Assistance Program.",
+    "This legislation highlights the bill's broad impact on food security."
   ],
   "quizzes": [
     {
-      "question": "What is the name of the new model introduced by OpenAI?",
+      "question": "What is the main purpose of the farm bill signed by Trump?",
       "options": [
-        "GPT-Ada",
-        "Voyager",
-        "AI-Model"
+        "To strengthen the agricultural safety net.",
+        "To reduce funding for food assistance.",
+        "To promote international trade."
       ],
       "answer": 0
     },
     {
-      "question": "What does the Voyager program provide access to?",
+      "question": "Which group is NOT mentioned as a beneficiary of the farm bill?",
       "options": [
-        "Advanced AI tools",
-        "Basic software",
-        "Data storage"
+        "U.S. beef producers.",
+        "Ethanol producers.",
+        "Dairy farmers."
       ],
-      "answer": 0
+      "answer": 2
     },
     {
-      "question": "What is one goal of the Voyager initiative?",
+      "question": "When was the farm bill signed into law?",
       "options": [
-        "To promote collaboration",
-        "To reduce costs",
-        "To limit access"
+        "December 23, 2026.",
+        "January 1, 2027.",
+        "December 23, 2025."
       ],
       "answer": 0
     }
   ],
   "rephraseTarget": [
     {
-      "original": "OpenAI is making a new model called GPT-Ada available through Voyager.",
-      "ai_suggestion": "OpenAI is providing access to a new model named GPT-Ada via the Voyager program."
+      "original": "This bill aims to strengthen the agricultural safety net.",
+      "ai_suggestion": "The objective of this legislation is to enhance the safety net for agriculture."
     },
     {
-      "original": "The model has been transformative internally.",
-      "ai_suggestion": "Internally, the model has had a transformative impact."
+      "original": "Key beneficiaries of this legislation include ethanol producers.",
+      "ai_suggestion": "Ethanol producers are among the primary beneficiaries of this law."
     }
   ]
 }
