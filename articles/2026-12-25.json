@@ -1,0 +1,75 @@
+{
+  "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+  "date": "2026-12-25",
+  "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+  "isWeeklyReview": false,
+  "summary": "On December 24, 2026, Treasury yields remained relatively stable as investors assessed the current inflation rates and the overall economic situation. The market's cautious stance reflects ongoing uncertainties surrounding economic indicators. With trading concluding early for Christmas Eve, participants are likely to remain vigilant in their evaluations of financial trends.",
+  "vocab": [
+    {
+      "word": "yields",
+      "meaning": "수익률"
+    },
+    {
+      "word": "inflation",
+      "meaning": "인플레이션"
+    },
+    {
+      "word": "investors",
+      "meaning": "투자자들"
+    },
+    {
+      "word": "assess",
+      "meaning": "평가하다"
+    },
+    {
+      "word": "cautious",
+      "meaning": "신중한"
+    }
+  ],
+  "shadowing": [
+    "Treasury yields are little changed.",
+    "Investors weigh the level of inflation.",
+    "The state of the economy is under scrutiny.",
+    "Trading ends early for Christmas Eve.",
+    "Market participants remain vigilant."
+  ],
+  "quizzes": [
+    {
+      "question": "What were Treasury yields doing on December 24, 2026?",
+      "options": [
+        "They were increasing.",
+        "They were little changed.",
+        "They were decreasing."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What are investors assessing?",
+      "options": [
+        "The level of inflation.",
+        "The stock market.",
+        "The unemployment rate."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why did trading end early on this day?",
+      "options": [
+        "It was a holiday.",
+        "There was a market crash.",
+        "Investors were not interested."
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Treasury yields are little changed on Thursday.",
+      "ai_suggestion": "On Thursday, Treasury yields showed minimal variation."
+    },
+    {
+      "original": "Investors weigh the level of inflation and the state of the economy.",
+      "ai_suggestion": "Investors are evaluating both inflation levels and the economic condition."
+    }
+  ]
+}
