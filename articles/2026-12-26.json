@@ -1,0 +1,75 @@
+{
+  "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+  "date": "2026-12-26",
+  "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+  "isWeeklyReview": false,
+  "summary": "In an intriguing article published by CNBC, twelve anonymous executives from the sports and media sectors share their bold predictions for the year 2027. These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media. As the industry evolves, these forecasts highlight the potential for transformative changes that could impact audiences and stakeholders alike.",
+  "vocab": [
+    {
+      "word": "executive",
+      "meaning": "임원"
+    },
+    {
+      "word": "predict",
+      "meaning": "예측하다"
+    },
+    {
+      "word": "bold",
+      "meaning": "대담한"
+    },
+    {
+      "word": "industry",
+      "meaning": "산업"
+    },
+    {
+      "word": "transformative",
+      "meaning": "변화를 가져오는"
+    }
+  ],
+  "shadowing": [
+    "Twelve anonymous executives share their predictions.",
+    "The article highlights significant shifts in sports.",
+    "Media executives discuss bold industry changes.",
+    "Transformative trends may redefine the landscape.",
+    "Expectations for 2027 include major impacts."
+  ],
+  "quizzes": [
+    {
+      "question": "What is the main focus of the article?",
+      "options": [
+        "Predictions for 2027",
+        "Historical events",
+        "Sports statistics"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Who made the predictions in the article?",
+      "options": [
+        "Fans",
+        "Anonymous executives",
+        "Journalists"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What type of changes are discussed?",
+      "options": [
+        "Minor adjustments",
+        "Transformative changes",
+        "Routine updates"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Twelve anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "ai_suggestion": "Each of the twelve unnamed executives from media and sports offers a daring prediction for the upcoming year."
+    },
+    {
+      "original": "These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media.",
+      "ai_suggestion": "These insights showcase their anticipations about major changes and trends that could reshape the sports and media sectors."
+    }
+  ]
+}

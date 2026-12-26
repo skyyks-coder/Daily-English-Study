@@ -1,75 +1,75 @@
 {
-  "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-  "date": "2026-12-25",
-  "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+  "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+  "date": "2026-12-26",
+  "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
   "isWeeklyReview": false,
-  "summary": "On December 24, 2026, Treasury yields remained relatively stable as investors assessed the current inflation rates and the overall economic situation. The market's cautious stance reflects ongoing uncertainties surrounding economic indicators. With trading concluding early for Christmas Eve, participants are likely to remain vigilant in their evaluations of financial trends.",
+  "summary": "In an intriguing article published by CNBC, twelve anonymous executives from the sports and media sectors share their bold predictions for the year 2027. These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media. As the industry evolves, these forecasts highlight the potential for transformative changes that could impact audiences and stakeholders alike.",
   "vocab": [
     {
-      "word": "yields",
-      "meaning": "수익률"
+      "word": "executive",
+      "meaning": "임원"
     },
     {
-      "word": "inflation",
-      "meaning": "인플레이션"
+      "word": "predict",
+      "meaning": "예측하다"
     },
     {
-      "word": "investors",
-      "meaning": "투자자들"
+      "word": "bold",
+      "meaning": "대담한"
     },
     {
-      "word": "assess",
-      "meaning": "평가하다"
+      "word": "industry",
+      "meaning": "산업"
     },
     {
-      "word": "cautious",
-      "meaning": "신중한"
+      "word": "transformative",
+      "meaning": "변화를 가져오는"
     }
   ],
   "shadowing": [
-    "Treasury yields are little changed.",
-    "Investors weigh the level of inflation.",
-    "The state of the economy is under scrutiny.",
-    "Trading ends early for Christmas Eve.",
-    "Market participants remain vigilant."
+    "Twelve anonymous executives share their predictions.",
+    "The article highlights significant shifts in sports.",
+    "Media executives discuss bold industry changes.",
+    "Transformative trends may redefine the landscape.",
+    "Expectations for 2027 include major impacts."
   ],
   "quizzes": [
     {
-      "question": "What were Treasury yields doing on December 24, 2026?",
+      "question": "What is the main focus of the article?",
       "options": [
-        "They were increasing.",
-        "They were little changed.",
-        "They were decreasing."
+        "Predictions for 2027",
+        "Historical events",
+        "Sports statistics"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Who made the predictions in the article?",
+      "options": [
+        "Fans",
+        "Anonymous executives",
+        "Journalists"
       ],
       "answer": 1
     },
     {
-      "question": "What are investors assessing?",
+      "question": "What type of changes are discussed?",
       "options": [
-        "The level of inflation.",
-        "The stock market.",
-        "The unemployment rate."
+        "Minor adjustments",
+        "Transformative changes",
+        "Routine updates"
       ],
-      "answer": 0
-    },
-    {
-      "question": "Why did trading end early on this day?",
-      "options": [
-        "It was a holiday.",
-        "There was a market crash.",
-        "Investors were not interested."
-      ],
-      "answer": 0
+      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Treasury yields are little changed on Thursday.",
-      "ai_suggestion": "On Thursday, Treasury yields showed minimal variation."
+      "original": "Twelve anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "ai_suggestion": "Each of the twelve unnamed executives from media and sports offers a daring prediction for the upcoming year."
     },
     {
-      "original": "Investors weigh the level of inflation and the state of the economy.",
-      "ai_suggestion": "Investors are evaluating both inflation levels and the economic condition."
+      "original": "These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media.",
+      "ai_suggestion": "These insights showcase their anticipations about major changes and trends that could reshape the sports and media sectors."
     }
   ]
 }
