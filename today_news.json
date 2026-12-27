@@ -1,75 +1,75 @@
 {
-  "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-  "date": "2026-12-26",
-  "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-  "isWeeklyReview": false,
-  "summary": "In an intriguing article published by CNBC, twelve anonymous executives from the sports and media sectors share their bold predictions for the year 2027. These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media. As the industry evolves, these forecasts highlight the potential for transformative changes that could impact audiences and stakeholders alike.",
+  "title": "Weekly English Review",
+  "date": "2026-12-27",
+  "link": "",
+  "isWeeklyReview": true,
+  "summary": "This week's articles highlight significant developments across various sectors, including small businesses utilizing prediction markets to manage risks, SpaceX's aborted Starship test flight due to a fuel leak, and OpenAI's launch of the GPT-Ada model through its Voyager program. Additionally, President Trump signed a farm bill aimed at strengthening agricultural safety nets, while Treasury yields remained stable amid investor assessments of inflation. Finally, anonymous executives from the sports and media industries shared bold predictions for transformative changes expected in 2027.",
   "vocab": [
     {
-      "word": "executive",
-      "meaning": "임원"
+      "word": "hedge",
+      "meaning": "위험을 줄이다"
     },
     {
-      "word": "predict",
-      "meaning": "예측하다"
+      "word": "liquidity",
+      "meaning": "유동성"
     },
     {
-      "word": "bold",
-      "meaning": "대담한"
-    },
-    {
-      "word": "industry",
-      "meaning": "산업"
+      "word": "abort",
+      "meaning": "중단하다"
     },
     {
       "word": "transformative",
       "meaning": "변화를 가져오는"
+    },
+    {
+      "word": "legislation",
+      "meaning": "법률 제정"
     }
   ],
   "shadowing": [
-    "Twelve anonymous executives share their predictions.",
-    "The article highlights significant shifts in sports.",
-    "Media executives discuss bold industry changes.",
-    "Transformative trends may redefine the landscape.",
-    "Expectations for 2027 include major impacts."
+    "Small businesses are increasingly using prediction markets.",
+    "SpaceX aborted the launch attempt.",
+    "OpenAI has introduced a new model named GPT-Ada.",
+    "President Trump signed a significant farm bill into law.",
+    "Treasury yields are little changed."
   ],
   "quizzes": [
     {
-      "question": "What is the main focus of the article?",
+      "question": "What is the primary purpose of small businesses using prediction markets?",
       "options": [
-        "Predictions for 2027",
-        "Historical events",
-        "Sports statistics"
+        "To increase their profits",
+        "To hedge against operational risks",
+        "To attract more customers"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What caused SpaceX to abort the Starship test flight?",
+      "options": [
+        "A technical malfunction",
+        "A fuel leak",
+        "Weather conditions"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is the main purpose of the farm bill signed by Trump?",
+      "options": [
+        "To strengthen the agricultural safety net.",
+        "To reduce funding for food assistance.",
+        "To promote international trade."
       ],
       "answer": 0
-    },
-    {
-      "question": "Who made the predictions in the article?",
-      "options": [
-        "Fans",
-        "Anonymous executives",
-        "Journalists"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What type of changes are discussed?",
-      "options": [
-        "Minor adjustments",
-        "Transformative changes",
-        "Routine updates"
-      ],
-      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Twelve anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "ai_suggestion": "Each of the twelve unnamed executives from media and sports offers a daring prediction for the upcoming year."
+      "original": "Small businesses are increasingly using prediction markets to hedge operating risks.",
+      "ai_suggestion": "An increasing number of small businesses are adopting prediction markets as a means to mitigate operational risks."
     },
     {
-      "original": "These insights reflect their expectations regarding significant shifts and trends that may redefine the landscape of sports and media.",
-      "ai_suggestion": "These insights showcase their anticipations about major changes and trends that could reshape the sports and media sectors."
+      "original": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system.",
+      "ai_suggestion": "The launch attempt by SpaceX was halted due to the discovery of a leak in the rocket's ground-side propellant system."
     }
   ]
 }
