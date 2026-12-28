@@ -1,0 +1,75 @@
+{
+  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+  "date": "2026-12-28",
+  "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+  "isWeeklyReview": false,
+  "summary": "In the competitive landscape of job interviews, particularly in tech, candidates must demonstrate their ability to identify and rectify AI errors. This skill not only showcases technical proficiency but also highlights a candidate's capacity to navigate ambiguity and engage in continuous learning. Hiring leaders emphasize that these attributes are crucial for standing out in a rapidly evolving job market. As AI technologies become more prevalent, the ability to critically assess their limitations will increasingly define successful candidates.",
+  "vocab": [
+    {
+      "word": "ambiguity",
+      "meaning": "모호함"
+    },
+    {
+      "word": "proficiency",
+      "meaning": "숙련도"
+    },
+    {
+      "word": "rectify",
+      "meaning": "바로잡다"
+    },
+    {
+      "word": "prevalent",
+      "meaning": "널리 퍼진"
+    },
+    {
+      "word": "attributes",
+      "meaning": "특성"
+    }
+  ],
+  "shadowing": [
+    "Candidates must demonstrate their ability to identify AI errors.",
+    "This skill showcases technical proficiency in the tech industry.",
+    "Hiring leaders emphasize the importance of continuous learning.",
+    "Navigating ambiguity is crucial for standing out in interviews.",
+    "The ability to assess AI limitations defines successful candidates."
+  ],
+  "quizzes": [
+    {
+      "question": "What is a key skill that candidates should demonstrate in tech interviews?",
+      "options": [
+        "Ability to identify AI errors",
+        "Ability to code in multiple languages",
+        "Ability to manage teams"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why is continuous learning important for job candidates?",
+      "options": [
+        "It helps in networking.",
+        "It showcases adaptability to changes.",
+        "It is not important."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does ambiguity refer to in the context of job interviews?",
+      "options": [
+        "Clarity in communication",
+        "Uncertainty in situations",
+        "Definitive answers"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Candidates must demonstrate their ability to identify AI errors.",
+      "ai_suggestion": "Job applicants should showcase their skill in spotting mistakes made by AI."
+    },
+    {
+      "original": "Hiring leaders emphasize the importance of continuous learning.",
+      "ai_suggestion": "Recruiters highlight the necessity of ongoing education for candidates."
+    }
+  ]
+}

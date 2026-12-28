@@ -1,75 +1,75 @@
 {
-  "title": "Weekly English Review",
-  "date": "2026-12-27",
-  "link": "",
-  "isWeeklyReview": true,
-  "summary": "This week's articles highlight significant developments across various sectors, including small businesses utilizing prediction markets to manage risks, SpaceX's aborted Starship test flight due to a fuel leak, and OpenAI's launch of the GPT-Ada model through its Voyager program. Additionally, President Trump signed a farm bill aimed at strengthening agricultural safety nets, while Treasury yields remained stable amid investor assessments of inflation. Finally, anonymous executives from the sports and media industries shared bold predictions for transformative changes expected in 2027.",
+  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+  "date": "2026-12-28",
+  "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+  "isWeeklyReview": false,
+  "summary": "In the competitive landscape of job interviews, particularly in tech, candidates must demonstrate their ability to identify and rectify AI errors. This skill not only showcases technical proficiency but also highlights a candidate's capacity to navigate ambiguity and engage in continuous learning. Hiring leaders emphasize that these attributes are crucial for standing out in a rapidly evolving job market. As AI technologies become more prevalent, the ability to critically assess their limitations will increasingly define successful candidates.",
   "vocab": [
     {
-      "word": "hedge",
-      "meaning": "위험을 줄이다"
+      "word": "ambiguity",
+      "meaning": "모호함"
     },
     {
-      "word": "liquidity",
-      "meaning": "유동성"
+      "word": "proficiency",
+      "meaning": "숙련도"
     },
     {
-      "word": "abort",
-      "meaning": "중단하다"
+      "word": "rectify",
+      "meaning": "바로잡다"
     },
     {
-      "word": "transformative",
-      "meaning": "변화를 가져오는"
+      "word": "prevalent",
+      "meaning": "널리 퍼진"
     },
     {
-      "word": "legislation",
-      "meaning": "법률 제정"
+      "word": "attributes",
+      "meaning": "특성"
     }
   ],
   "shadowing": [
-    "Small businesses are increasingly using prediction markets.",
-    "SpaceX aborted the launch attempt.",
-    "OpenAI has introduced a new model named GPT-Ada.",
-    "President Trump signed a significant farm bill into law.",
-    "Treasury yields are little changed."
+    "Candidates must demonstrate their ability to identify AI errors.",
+    "This skill showcases technical proficiency in the tech industry.",
+    "Hiring leaders emphasize the importance of continuous learning.",
+    "Navigating ambiguity is crucial for standing out in interviews.",
+    "The ability to assess AI limitations defines successful candidates."
   ],
   "quizzes": [
     {
-      "question": "What is the primary purpose of small businesses using prediction markets?",
+      "question": "What is a key skill that candidates should demonstrate in tech interviews?",
       "options": [
-        "To increase their profits",
-        "To hedge against operational risks",
-        "To attract more customers"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What caused SpaceX to abort the Starship test flight?",
-      "options": [
-        "A technical malfunction",
-        "A fuel leak",
-        "Weather conditions"
-      ],
-      "answer": 1
-    },
-    {
-      "question": "What is the main purpose of the farm bill signed by Trump?",
-      "options": [
-        "To strengthen the agricultural safety net.",
-        "To reduce funding for food assistance.",
-        "To promote international trade."
+        "Ability to identify AI errors",
+        "Ability to code in multiple languages",
+        "Ability to manage teams"
       ],
       "answer": 0
+    },
+    {
+      "question": "Why is continuous learning important for job candidates?",
+      "options": [
+        "It helps in networking.",
+        "It showcases adaptability to changes.",
+        "It is not important."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does ambiguity refer to in the context of job interviews?",
+      "options": [
+        "Clarity in communication",
+        "Uncertainty in situations",
+        "Definitive answers"
+      ],
+      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Small businesses are increasingly using prediction markets to hedge operating risks.",
-      "ai_suggestion": "An increasing number of small businesses are adopting prediction markets as a means to mitigate operational risks."
+      "original": "Candidates must demonstrate their ability to identify AI errors.",
+      "ai_suggestion": "Job applicants should showcase their skill in spotting mistakes made by AI."
     },
     {
-      "original": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system.",
-      "ai_suggestion": "The launch attempt by SpaceX was halted due to the discovery of a leak in the rocket's ground-side propellant system."
+      "original": "Hiring leaders emphasize the importance of continuous learning.",
+      "ai_suggestion": "Recruiters highlight the necessity of ongoing education for candidates."
     }
   ]
 }
