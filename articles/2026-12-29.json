@@ -1,0 +1,75 @@
+{
+  "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+  "date": "2026-12-29",
+  "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+  "isWeeklyReview": false,
+  "summary": "Recent U.S. military strikes in Cuba have caused significant disruptions to flight schedules, impacting numerous travelers. As a result, many individuals are left questioning the effectiveness of their travel insurance in covering the incurred costs. It is important for travelers to understand the limitations of their policies during such unforeseen events. While some insurance plans may offer partial reimbursements, others may not provide any coverage for cancellations due to military actions. Therefore, it is crucial for travelers to review their insurance terms carefully before embarking on their journeys.",
+  "vocab": [
+    {
+      "word": "disruption",
+      "meaning": "혼란, 방해"
+    },
+    {
+      "word": "reimbursements",
+      "meaning": "환급, 보상"
+    },
+    {
+      "word": "incurred",
+      "meaning": "발생한, 초래된"
+    },
+    {
+      "word": "limitations",
+      "meaning": "제한, 한계"
+    },
+    {
+      "word": "policies",
+      "meaning": "정책, 방침"
+    }
+  ],
+  "shadowing": [
+    "U.S. strikes on Cuba have disrupted flights.",
+    "Travel insurance might not help recoup costs.",
+    "Travelers should understand their insurance limitations.",
+    "Some policies may offer partial reimbursements.",
+    "Reviewing insurance terms is crucial before traveling."
+  ],
+  "quizzes": [
+    {
+      "question": "What caused the flight disruptions in Cuba?",
+      "options": [
+        "U.S. military strikes",
+        "Natural disasters",
+        "Technical failures"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What might travel insurance not cover?",
+      "options": [
+        "Flight cancellations due to military actions",
+        "Lost luggage",
+        "Medical emergencies"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why is it important to review insurance terms?",
+      "options": [
+        "To ensure full coverage during travel",
+        "To find cheaper options",
+        "To understand local laws"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "U.S. strikes on Cuba disrupted flights.",
+      "ai_suggestion": "Flights were disrupted due to U.S. strikes on Cuba."
+    },
+    {
+      "original": "Travel insurance might not help recoup costs for impacted travelers.",
+      "ai_suggestion": "Impacted travelers may find that travel insurance does not assist in recovering costs."
+    }
+  ]
+}

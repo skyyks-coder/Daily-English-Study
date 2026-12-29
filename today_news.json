@@ -1,75 +1,75 @@
 {
-  "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-  "date": "2026-12-28",
-  "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+  "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+  "date": "2026-12-29",
+  "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
   "isWeeklyReview": false,
-  "summary": "In the competitive landscape of job interviews, particularly in tech, candidates must demonstrate their ability to identify and rectify AI errors. This skill not only showcases technical proficiency but also highlights a candidate's capacity to navigate ambiguity and engage in continuous learning. Hiring leaders emphasize that these attributes are crucial for standing out in a rapidly evolving job market. As AI technologies become more prevalent, the ability to critically assess their limitations will increasingly define successful candidates.",
+  "summary": "Recent U.S. military strikes in Cuba have caused significant disruptions to flight schedules, impacting numerous travelers. As a result, many individuals are left questioning the effectiveness of their travel insurance in covering the incurred costs. It is important for travelers to understand the limitations of their policies during such unforeseen events. While some insurance plans may offer partial reimbursements, others may not provide any coverage for cancellations due to military actions. Therefore, it is crucial for travelers to review their insurance terms carefully before embarking on their journeys.",
   "vocab": [
     {
-      "word": "ambiguity",
-      "meaning": "모호함"
+      "word": "disruption",
+      "meaning": "혼란, 방해"
     },
     {
-      "word": "proficiency",
-      "meaning": "숙련도"
+      "word": "reimbursements",
+      "meaning": "환급, 보상"
     },
     {
-      "word": "rectify",
-      "meaning": "바로잡다"
+      "word": "incurred",
+      "meaning": "발생한, 초래된"
     },
     {
-      "word": "prevalent",
-      "meaning": "널리 퍼진"
+      "word": "limitations",
+      "meaning": "제한, 한계"
     },
     {
-      "word": "attributes",
-      "meaning": "특성"
+      "word": "policies",
+      "meaning": "정책, 방침"
     }
   ],
   "shadowing": [
-    "Candidates must demonstrate their ability to identify AI errors.",
-    "This skill showcases technical proficiency in the tech industry.",
-    "Hiring leaders emphasize the importance of continuous learning.",
-    "Navigating ambiguity is crucial for standing out in interviews.",
-    "The ability to assess AI limitations defines successful candidates."
+    "U.S. strikes on Cuba have disrupted flights.",
+    "Travel insurance might not help recoup costs.",
+    "Travelers should understand their insurance limitations.",
+    "Some policies may offer partial reimbursements.",
+    "Reviewing insurance terms is crucial before traveling."
   ],
   "quizzes": [
     {
-      "question": "What is a key skill that candidates should demonstrate in tech interviews?",
+      "question": "What caused the flight disruptions in Cuba?",
       "options": [
-        "Ability to identify AI errors",
-        "Ability to code in multiple languages",
-        "Ability to manage teams"
+        "U.S. military strikes",
+        "Natural disasters",
+        "Technical failures"
       ],
       "answer": 0
     },
     {
-      "question": "Why is continuous learning important for job candidates?",
+      "question": "What might travel insurance not cover?",
       "options": [
-        "It helps in networking.",
-        "It showcases adaptability to changes.",
-        "It is not important."
+        "Flight cancellations due to military actions",
+        "Lost luggage",
+        "Medical emergencies"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "What does ambiguity refer to in the context of job interviews?",
+      "question": "Why is it important to review insurance terms?",
       "options": [
-        "Clarity in communication",
-        "Uncertainty in situations",
-        "Definitive answers"
+        "To ensure full coverage during travel",
+        "To find cheaper options",
+        "To understand local laws"
       ],
-      "answer": 1
+      "answer": 0
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Candidates must demonstrate their ability to identify AI errors.",
-      "ai_suggestion": "Job applicants should showcase their skill in spotting mistakes made by AI."
+      "original": "U.S. strikes on Cuba disrupted flights.",
+      "ai_suggestion": "Flights were disrupted due to U.S. strikes on Cuba."
     },
     {
-      "original": "Hiring leaders emphasize the importance of continuous learning.",
-      "ai_suggestion": "Recruiters highlight the necessity of ongoing education for candidates."
+      "original": "Travel insurance might not help recoup costs for impacted travelers.",
+      "ai_suggestion": "Impacted travelers may find that travel insurance does not assist in recovering costs."
     }
   ]
 }
