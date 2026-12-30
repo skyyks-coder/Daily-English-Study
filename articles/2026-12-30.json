@@ -1,0 +1,75 @@
+{
+  "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+  "date": "2026-12-30",
+  "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+  "isWeeklyReview": false,
+  "summary": "Nvidia has been identified as a potential 'contrarian' investment for the year 2027, suggesting that it may outperform market expectations. Market analyst Mike Khouw has developed a trading strategy that capitalizes on this potential, viewing Nvidia as a 'coiled spring' ready to release significant energy. This perspective indicates a belief in Nvidia's capacity for substantial growth, particularly in the rapidly evolving AI sector.",
+  "vocab": [
+    {
+      "word": "contrarian",
+      "meaning": "반대 의견을 가진 사람"
+    },
+    {
+      "word": "coiled spring",
+      "meaning": "감긴 스프링"
+    },
+    {
+      "word": "trading strategy",
+      "meaning": "거래 전략"
+    },
+    {
+      "word": "potential",
+      "meaning": "잠재력"
+    },
+    {
+      "word": "outperform",
+      "meaning": "능가하다"
+    }
+  ],
+  "shadowing": [
+    "Nvidia may be a coiled spring.",
+    "Mike Khouw is trading Nvidia.",
+    "It could be the surprise contrarian pick.",
+    "The AI sector is rapidly evolving.",
+    "Nvidia has substantial growth potential."
+  ],
+  "quizzes": [
+    {
+      "question": "What is Mike Khouw's view on Nvidia?",
+      "options": [
+        "A potential failure",
+        "A coiled spring",
+        "A stable investment"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What year is Nvidia expected to be a contrarian pick?",
+      "options": [
+        "2026",
+        "2027",
+        "2028"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In which sector is Nvidia expected to grow?",
+      "options": [
+        "Automotive",
+        "AI",
+        "Healthcare"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Nvidia could be the surprise 'contrarian' pick of 2027.",
+      "ai_suggestion": "Nvidia may emerge as an unexpected 'contrarian' choice for 2027."
+    },
+    {
+      "original": "Mike Khouw is trading it.",
+      "ai_suggestion": "Mike Khouw is engaging in trading activities with it."
+    }
+  ]
+}
