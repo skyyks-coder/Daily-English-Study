@@ -1,0 +1,75 @@
+{
+  "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+  "date": "2026-12-31",
+  "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+  "isWeeklyReview": false,
+  "summary": "Starbucks is set to innovate its food offerings in 2027, focusing on a variety of new items that include pizza-inspired bites, updated bakery selections, and revamped breakfast sandwiches. This initiative is part of a broader strategy to enhance customer experience and drive sales growth. As the company continues to recover from previous challenges, these new menu items aim to attract a diverse clientele and reinvigorate its brand image.",
+  "vocab": [
+    {
+      "word": "innovate",
+      "meaning": "혁신하다"
+    },
+    {
+      "word": "revamped",
+      "meaning": "개편된"
+    },
+    {
+      "word": "clientele",
+      "meaning": "고객층"
+    },
+    {
+      "word": "menu",
+      "meaning": "메뉴"
+    },
+    {
+      "word": "strategy",
+      "meaning": "전략"
+    }
+  ],
+  "shadowing": [
+    "Starbucks is set to innovate its food offerings in 2027.",
+    "The new items include pizza-inspired bites and updated bakery selections.",
+    "This initiative aims to enhance customer experience.",
+    "The company is recovering from previous challenges.",
+    "These new menu items are designed to attract a diverse clientele."
+  ],
+  "quizzes": [
+    {
+      "question": "What type of new food items will Starbucks test in 2027?",
+      "options": [
+        "Pizza-inspired bites",
+        "Salad options",
+        "Dessert items"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is one goal of Starbucks' new food offerings?",
+      "options": [
+        "To increase sales growth",
+        "To reduce menu variety",
+        "To eliminate breakfast items"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What year is Starbucks planning to test new food items?",
+      "options": [
+        "2026",
+        "2027",
+        "2028"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "Starbucks plans to test new food in 2027.",
+      "ai_suggestion": "In 2027, Starbucks intends to trial new food items."
+    },
+    {
+      "original": "This initiative is part of a broader strategy to enhance customer experience.",
+      "ai_suggestion": "This effort is a component of a larger strategy aimed at improving customer satisfaction."
+    }
+  ]
+}

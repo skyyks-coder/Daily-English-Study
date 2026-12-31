@@ -1,75 +1,75 @@
 {
-  "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-  "date": "2026-12-30",
-  "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+  "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+  "date": "2026-12-31",
+  "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
   "isWeeklyReview": false,
-  "summary": "Nvidia has been identified as a potential 'contrarian' investment for the year 2027, suggesting that it may outperform market expectations. Market analyst Mike Khouw has developed a trading strategy that capitalizes on this potential, viewing Nvidia as a 'coiled spring' ready to release significant energy. This perspective indicates a belief in Nvidia's capacity for substantial growth, particularly in the rapidly evolving AI sector.",
+  "summary": "Starbucks is set to innovate its food offerings in 2027, focusing on a variety of new items that include pizza-inspired bites, updated bakery selections, and revamped breakfast sandwiches. This initiative is part of a broader strategy to enhance customer experience and drive sales growth. As the company continues to recover from previous challenges, these new menu items aim to attract a diverse clientele and reinvigorate its brand image.",
   "vocab": [
     {
-      "word": "contrarian",
-      "meaning": "반대 의견을 가진 사람"
+      "word": "innovate",
+      "meaning": "혁신하다"
     },
     {
-      "word": "coiled spring",
-      "meaning": "감긴 스프링"
+      "word": "revamped",
+      "meaning": "개편된"
     },
     {
-      "word": "trading strategy",
-      "meaning": "거래 전략"
+      "word": "clientele",
+      "meaning": "고객층"
     },
     {
-      "word": "potential",
-      "meaning": "잠재력"
+      "word": "menu",
+      "meaning": "메뉴"
     },
     {
-      "word": "outperform",
-      "meaning": "능가하다"
+      "word": "strategy",
+      "meaning": "전략"
     }
   ],
   "shadowing": [
-    "Nvidia may be a coiled spring.",
-    "Mike Khouw is trading Nvidia.",
-    "It could be the surprise contrarian pick.",
-    "The AI sector is rapidly evolving.",
-    "Nvidia has substantial growth potential."
+    "Starbucks is set to innovate its food offerings in 2027.",
+    "The new items include pizza-inspired bites and updated bakery selections.",
+    "This initiative aims to enhance customer experience.",
+    "The company is recovering from previous challenges.",
+    "These new menu items are designed to attract a diverse clientele."
   ],
   "quizzes": [
     {
-      "question": "What is Mike Khouw's view on Nvidia?",
+      "question": "What type of new food items will Starbucks test in 2027?",
       "options": [
-        "A potential failure",
-        "A coiled spring",
-        "A stable investment"
+        "Pizza-inspired bites",
+        "Salad options",
+        "Dessert items"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
-      "question": "What year is Nvidia expected to be a contrarian pick?",
+      "question": "What is one goal of Starbucks' new food offerings?",
+      "options": [
+        "To increase sales growth",
+        "To reduce menu variety",
+        "To eliminate breakfast items"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What year is Starbucks planning to test new food items?",
       "options": [
         "2026",
         "2027",
         "2028"
       ],
       "answer": 1
-    },
-    {
-      "question": "In which sector is Nvidia expected to grow?",
-      "options": [
-        "Automotive",
-        "AI",
-        "Healthcare"
-      ],
-      "answer": 1
     }
   ],
   "rephraseTarget": [
     {
-      "original": "Nvidia could be the surprise 'contrarian' pick of 2027.",
-      "ai_suggestion": "Nvidia may emerge as an unexpected 'contrarian' choice for 2027."
+      "original": "Starbucks plans to test new food in 2027.",
+      "ai_suggestion": "In 2027, Starbucks intends to trial new food items."
     },
     {
-      "original": "Mike Khouw is trading it.",
-      "ai_suggestion": "Mike Khouw is engaging in trading activities with it."
+      "original": "This initiative is part of a broader strategy to enhance customer experience.",
+      "ai_suggestion": "This effort is a component of a larger strategy aimed at improving customer satisfaction."
     }
   ]
 }
