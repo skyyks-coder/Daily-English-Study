@@ -1,0 +1,75 @@
+{
+  "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+  "date": "2027-01-01",
+  "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+  "isWeeklyReview": false,
+  "summary": "A significant court ruling has emerged from New York, impacting the cryptocurrency market by halting the approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives, and Bitnomial. This decision comes as a legal challenge unfolds, raising questions about the future of these trading platforms. The ruling has sent ripples through the financial community, particularly among investors who were engaged in these popular trades. As the situation develops, market participants are left to navigate the uncertainties introduced by this judicial intervention.",
+  "vocab": [
+    {
+      "word": "ruling",
+      "meaning": "판결"
+    },
+    {
+      "word": "perpetual",
+      "meaning": "영구적인"
+    },
+    {
+      "word": "challenge",
+      "meaning": "도전"
+    },
+    {
+      "word": "impact",
+      "meaning": "영향"
+    },
+    {
+      "word": "navigate",
+      "meaning": "탐색하다"
+    }
+  ],
+  "shadowing": [
+    "A New York federal judge has made a significant ruling.",
+    "The approvals for single-stock perpetual futures are now on hold.",
+    "Kalshi, Coinbase Derivatives, and Bitnomial are affected by this decision.",
+    "Investors are facing uncertainty in the cryptocurrency market.",
+    "The legal challenge will determine the future of these trading platforms."
+  ],
+  "quizzes": [
+    {
+      "question": "What did the New York federal judge rule?",
+      "options": [
+        "To approve single-stock perpetual futures",
+        "To stay approvals for single-stock perpetual futures",
+        "To ban all cryptocurrency trades"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which companies are mentioned in the ruling?",
+      "options": [
+        "Kalshi and Bitnomial",
+        "Coinbase and Binance",
+        "Kraken and Bitfinex"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What is the main consequence of the ruling?",
+      "options": [
+        "Increased trading activity",
+        "Uncertainty in the market",
+        "Immediate legal action against traders"
+      ],
+      "answer": 1
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "A New York federal judge stayed approvals for single-stock perpetual futures.",
+      "ai_suggestion": "A federal judge in New York has put a hold on the approvals for single-stock perpetual futures."
+    },
+    {
+      "original": "This decision comes as a legal challenge proceeds.",
+      "ai_suggestion": "This ruling occurs while a legal challenge is ongoing."
+    }
+  ]
+}
