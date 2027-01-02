@@ -1,0 +1,75 @@
+{
+  "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+  "date": "2027-01-02",
+  "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+  "isWeeklyReview": false,
+  "summary": "In a recent interview, David Levine, the global co-head of real estate at Blackstone, shared insights on the burgeoning field of data centers and their potential as a reliable investment. He emphasized the importance of understanding market trends and consumer demands in the entertainment real estate sector. Levine also discussed his current investment strategies, highlighting a focus on sectors that demonstrate resilience and growth potential amid changing economic conditions.",
+  "vocab": [
+    {
+      "word": "investment",
+      "meaning": "투자"
+    },
+    {
+      "word": "resilience",
+      "meaning": "회복력"
+    },
+    {
+      "word": "strategies",
+      "meaning": "전략"
+    },
+    {
+      "word": "emphasize",
+      "meaning": "강조하다"
+    },
+    {
+      "word": "trends",
+      "meaning": "경향"
+    }
+  ],
+  "shadowing": [
+    "David Levine discussed the importance of data centers.",
+    "He highlighted the growth potential in entertainment real estate.",
+    "Levine shared his investment strategies for the current market.",
+    "Understanding consumer demands is crucial for success.",
+    "Blackstone is focusing on resilient sectors for future investments."
+  ],
+  "quizzes": [
+    {
+      "question": "What does David Levine emphasize about data centers?",
+      "options": [
+        "They are a reliable investment.",
+        "They are declining in importance.",
+        "They are only for tech companies."
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which sector is highlighted for its growth potential?",
+      "options": [
+        "Retail real estate",
+        "Entertainment real estate",
+        "Industrial real estate"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is a key factor for success mentioned by Levine?",
+      "options": [
+        "Market trends",
+        "Government regulations",
+        "Historical data"
+      ],
+      "answer": 0
+    }
+  ],
+  "rephraseTarget": [
+    {
+      "original": "David Levine discussed the importance of data centers.",
+      "ai_suggestion": "David Levine talked about how crucial data centers are."
+    },
+    {
+      "original": "He highlighted the growth potential in entertainment real estate.",
+      "ai_suggestion": "He pointed out the opportunities for growth in the entertainment real estate sector."
+    }
+  ]
+}
